@@ -127,7 +127,7 @@ Similar to `Hierarchy`, `CurrentlyAnalayzedView` also contains only one JSON obj
 
 Each XML object may have many attributes. All possible attributes are listed below.
 - **Class Name**: View's class type
-- **accessibilityIdentifier**: The accessibility identifier of the View -- Attest automatically adds an accessibilityIdentifier if one is not exist
+- **accessibilityIdentifier**: The accessibility identifier of the View -- Attest automatically adds an accessibilityIdentifier if one does not exist
 - **isAccessibilityElement**: `true` if View is marked as an accessibilityElement; `false` otherwise
 
 ### /api/highlight/* - Highlight a View in Your Application
