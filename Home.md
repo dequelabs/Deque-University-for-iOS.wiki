@@ -23,7 +23,7 @@ Embed the framework into **debug builds** of your application to gain access to 
   <img src="https://rawgit.com/dequelabs/Deque-University-for-iOS/master/screenshots/attest_manual_arch_diagram.png" width="500" alt="Side By side menu and Color Contrast example.">
 </p>
 
-### Alongside Your Exists UI/Unit Tests
+### Alongside Your Existing UI/Unit Tests
 
 Add our Framework to your existing test process. Access our Automated API and analyze your application for Accessibility simply by adding:
 
