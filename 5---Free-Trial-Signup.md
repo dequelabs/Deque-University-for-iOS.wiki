@@ -1,0 +1,5 @@
+In order to build this repository, you will need access to the Attest iOS Framework. If you are a customer, utilize your Artifactory API key. IF not, sign up for a free trial to receive an API Key that will give you access to a limited version of the library.
+
+[Free trial sign up page.](https://accessibility.deque.com/ios-accessibility-testing-free-trial)
+
+NOTE: The version of the framework you will fetch is functionally limited. You will get reports from every rule on the number of violations, but will only get debugging information for the Color Contrast rule. The API for the limited and full versions are identical and transitioning to the full version is trivial. Contact a Deque representative if you're interested in licensing WorldSpace for iOS and gaining access to this information for the other rules.
