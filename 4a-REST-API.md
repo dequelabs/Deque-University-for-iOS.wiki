@@ -2,11 +2,11 @@
 
 You can view the same Attest results in many different formats using our REST API.
 
-## Attach the Service to your Application
+### Attach the Service to your Application
 
 In order to use the REST API, you first have to [start the WorldSpace Attest HTTP Server](https://github.com/dequelabs/Deque-University-for-iOS/blob/b7fb50dcad933e2a45a7a5b99ea0f7f1474bb8b8/DequeUniversityForIOS/AppDelegate.swift#L21) in your AppDelegate file.
 
-## Connect to your Device
+### Connect to your Device
 
 Ensure you can connect to the TCP Port on your device. In a default configuration the link would look something like this:
 
@@ -18,6 +18,8 @@ Connecting to a simulator requires no extra effort. A local host connection to s
 
 ### Trial Version
 Many REST Endpoints are only available in the full version of the Attest Framework. Endpoints that only work in the full version are marked as such. To learn more about upgrading to the full version, please visit [Deque's website](https://www.deque.com), or if you're already an Enterprise Customer, speak with an Engagement Manger about getting full access.
+
+## REST API Documentation
 
 ### [/api/audit_results](https://rawgit.com/dequelabs/Deque-University-for-iOS/master/docs/audit_example.json) * Retrieving Accessibility Report as Flat JSON Structure
 
