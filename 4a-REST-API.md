@@ -164,4 +164,21 @@ Visiting [http://localhost:48485/api/remove_highlight](http://localhost:48485/ap
 An example can also be found [here](https://github.com/dequelabs/Deque-University-for-iOS/blob/b7fb50dcad933e2a45a7a5b99ea0f7f1474bb8b8/DequeUniversityForIOSUITests/DemoUITest.swift#L52).
 
 ### /api/screenshot.html - * Explore the View Hierarchy Interactively
-`/api/screenshot.html` captures the current screen of your application and returns an HTML file containing this screenshot, along with an XML version of the view hierarchy. This HTML file can be saved and used outside of your current developer session! If opened in a web browser, you can use the "Inspect Element" option that many browsers support to interact with an XML version of your app's screen. If you wish to only retrieve the XML without a screenshot, see `/api/hierarchy`. Please see [the README](https://github.com/dequelabs/Deque-University-for-iOS#new-feature---share-screenshots-with-xml) for more information.
+This REST endpoint gives you access to powerful Accessibility debugging tools in one HTML file.
+
+#### Screenshot
+`/api/screenshot.html` captures the current screen of your application and will display it in the browser window.
+
+#### Interactive
+You can interact with this screenshot in multiple ways! You can explore the View hierarchy by
+- opening your [browser's dev tools](https://support.airtable.com/hc/en-us/articles/232313848-How-to-open-the-developer-console)
+- resizing the viewport so the image is the appropriate size
+- explore the hierarchy of your application in the DevTools Elements panel
+
+You can also see which views are Accessibility Focusable by simply exploring the screenshot! Accessibility Focusable views will be highlighted as you explore.
+
+#### Easily Distributable
+You can export and save this HTML file and reference it even after the application is closed. The screenshot and all debugging tools will still be available!
+
+#### Example
+You can try it out with this [example](https://cdn.rawgit.com/dequelabs/Deque-University-for-iOS/708e1896/screenshots/screenshot.html)!
