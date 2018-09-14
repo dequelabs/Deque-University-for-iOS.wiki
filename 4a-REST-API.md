@@ -4,7 +4,7 @@ In order to use the REST API, you first have to [start the WorldSpace Attest HTT
 
 **NOTE:** Many REST Endpoints are only available in the full version of the Attest Framework. Endpoints that only work in the full version are marked with an asterisk(*). To learn more about upgrading to the full version, please visit [Deque's website](https://www.deque.com), or if you're already an Enterprise Customer, speak with an Engagement Manger about getting full access.
 
-### [/api/audit_report](http://localhost:48485/api/audit_report) * Retrieving Accessibility Report as Flat JSON Structure
+### [/api/audit_results](http://localhost:48485/api/audit_results) * Retrieving Accessibility Report as Flat JSON Structure
 
 Attest can return results in many different formats after doing an accessibility analysis of the current screen. You can use this REST endpoint to retrieve the results in a flat JSON structure.
 
