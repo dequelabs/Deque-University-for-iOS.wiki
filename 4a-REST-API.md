@@ -1,18 +1,27 @@
+# Using the Attest iOS REST API 
+
 You can view the same Attest results in many different formats using our REST API.
+
+## Attach the Service to your Application
 
 In order to use the REST API, you first have to [start the WorldSpace Attest HTTP Server](https://github.com/dequelabs/Deque-University-for-iOS/blob/b7fb50dcad933e2a45a7a5b99ea0f7f1474bb8b8/DequeUniversityForIOS/AppDelegate.swift#L21) in your AppDelegate file.
 
-**NOTE:** Many REST Endpoints are only available in the full version of the Attest Framework. Endpoints that only work in the full version are marked with an asterisk(*). To learn more about upgrading to the full version, please visit [Deque's website](https://www.deque.com), or if you're already an Enterprise Customer, speak with an Engagement Manger about getting full access.
+## Connect to your Device
 
-### [/api/audit_results](http://localhost:48485/api/audit_results) * Retrieving Accessibility Report as Flat JSON Structure
+Ensure you can connect to the TCP Port on your device. In a default configuration the link would look something like this:
+
+`http://localhost:48485/pick_endpoint_below`
+
+### Apple iOS Simulator vs Device
+
+Connecting to a simulator requires no extra effort. A local host connection to services on your simulator is automatically created. **For Devices** you will need to utilize a utility like iProxy, to forward ports from your device to your browser.
+
+### Trial Version
+Many REST Endpoints are only available in the full version of the Attest Framework. Endpoints that only work in the full version are marked as such. To learn more about upgrading to the full version, please visit [Deque's website](https://www.deque.com), or if you're already an Enterprise Customer, speak with an Engagement Manger about getting full access.
+
+### [/api/audit_results](https://rawgit.com/dequelabs/Deque-University-for-iOS/master/docs/audit_example.json) * Retrieving Accessibility Report as Flat JSON Structure
 
 Attest can return results in many different formats after doing an accessibility analysis of the current screen. You can use this REST endpoint to retrieve the results in a flat JSON structure.
-
-`/api/audit_report/` runs Attest on the current screen, and returns the results as JSON. There are two main objects in these results:
-- **Totals**: a summary of analysis results, sorted by Rule (as an array of objects)
-- **Audit Entries**: a list of violations within the current state of your app (as an array of objects)
-
-Each object contains several attributes that are described in detail below.
 
 #### Totals
 `Totals` gives a summary of analysis results, by Rule. Each Rule summary is indexed by its RuleId, and has three attributes:
