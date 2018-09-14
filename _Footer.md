@@ -1,0 +1,1 @@
+For Attest Support add an [Issue Here](https://github.com/dequelabs/Deque-University-for-iOS/issues) or contact helpdesk@deque.com.
