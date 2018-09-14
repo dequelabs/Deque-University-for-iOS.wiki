@@ -39,7 +39,6 @@ Additionally, any information that the Rule used about the View will be displaye
             "passes" : #,
             "violations" : #
         }
-        <One Object per Rule>
         ...
     },
     "Audit Entries" : [
@@ -51,7 +50,7 @@ Additionally, any information that the Rule used about the View will be displaye
             "tags" : [
                 <TAGS>
             ]
-            <Other information about failing view>
+            <Additional Information>
         },
         ...
     ]
