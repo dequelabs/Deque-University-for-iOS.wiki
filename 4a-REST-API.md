@@ -1,0 +1,156 @@
+You can view the same Attest results in many different formats using our REST API.
+
+In order to use the REST API, you first have to [start the WorldSpace Attest HTTP Server](https://github.com/dequelabs/Deque-University-for-iOS/blob/b7fb50dcad933e2a45a7a5b99ea0f7f1474bb8b8/DequeUniversityForIOS/AppDelegate.swift#L21) in your AppDelegate file.
+
+**NOTE:** Many REST Endpoints are only available in the full version of the Attest Framework. Endpoints that only work in the full version are marked with an asterisk(*). To learn more about upgrading to the full version, please visit [Deque's website](https://www.deque.com), or if you're already an Enterprise Customer, speak with an Engagement Manger about getting full access.
+
+### /api/audit_report - * Retrieving Accessibility Report as Flat JSON Structure
+[http://localhost:48485/api/audit_report](http://localhost:48485/api/audit_report)
+
+Attest can return results in many different formats after doing an accessibility analysis of the current screen. You can use this REST endpoint to retrieve the results in a flat JSON structure.
+
+`/api/audit_report/` runs Attest on the current screen, and returns the results as JSON. There are two main objects in these results:
+- **Totals**: a summary of analysis results, sorted by Rule (as an array of objects)
+- **Audit Entries**: a list of violations within the current state of your app (as an array of objects)
+
+Each object contains several attributes that are described in detail below.
+
+#### Totals
+`Totals` gives a summary of analysis results, by Rule. Each Rule summary is indexed by its RuleId, and has three attributes:
+- **incompletes**: total number of views that could not be analyzed by this Rule
+- **violations**: total number of views that failed this Rule
+- **passes**: total number of views that passed this Rule
+
+#### Audit Entries
+`Audit Entries` lists all of the accessibility violations found within the current state of your app. If no violations are present in the summary, there will be no violations in this array (will return empty). Each violation has certain attributes:
+- **impact**: how much of an accessibility concern this violation is (MINOR to CRITICAL)
+- **accessibilityIdentifier**: the accessibilityIdentifier of the failing View. Attest automatically assigns an Id to a View is no accessibilityIdentifier is present
+- **view**: the View's description
+- **tags**: any tags that this violation has. Indicates what technologies are affected by this accessibility issue, and the type of violation (WCAG 2.1, Platform Guideline, or Best Practice)
+
+Additionally, any information that the Rule used about the View will be displayed here, as custom attributes. 
+
+#### Example
+```
+{
+    "Totals" : {
+        "<Rule Id>" : {
+            "incompletes" : #,
+            "passes" : #,
+            "violations" : #
+        }
+        <One Object per Rule>
+        ...
+    },
+    "Audit Entries" : [
+        {
+            "accessibilityIdentifier" : "<AccessibilityIdentifier>",
+            "view" : "<View>",
+            "Class Name" : "<Class Name>",
+            "impact" : "IMPACT_TYPE",
+            "tags" : [
+                <TAGS>
+            ]
+            <Other information about failing view>
+        },
+        ...
+    ]
+}
+```
+
+### /api/axe_results - Retrieving Accessibility Report as Axe Structure
+[http://localhost:48485/api/axe_results](http://localhost:48485/api/axe_results)
+
+This REST Endpoint will run Attest on the current screen of your app and return results in the aXe Result format. More information about the aXe Result format can be found [here](https://github.com/dequelabs/axe-core/blob/develop/doc/API.md#section-2-api-reference).
+
+### /api/debug - * Retrieving Information about On-Screen View Hierarchy
+[http://localhost:48485/api/debug](http://localhost:48485/api/dubug)
+
+Attest runs its Rule engine only on the top-most View Controller currently on-screen to avoid false positives with some of our Rules. You can use this REST endpoint to understand which View Controller is being analyzed, and what Views are scanned by Attest.
+
+`/api/debug/` grabs the hierarchy of the application's current views and displays it as JSON. There are two main JSON objects that it returns:
+- **Hierarchy**: the current View Controller hierarchy
+- **CurrentlyAnalyzedView**: the View hierarchy of the top-most View Controller
+
+Each object contains several attributes that are described in detail below.
+
+#### Hierarchy
+`Hierarchy` displays the current View Controller hierarchy of your application. Each View Controller is represented by one JSON object with a few attributes, detailed below. 
+
+- **className:** The View Controller's class name
+- **title:** the View Controller's title (optional)
+- **presentedViewController:** a JSON object of the modal View Controller (optional)
+- **restorationIdentifier:** the restoration identifier of the View Controller (optional)
+- **childViewControllers:** an array of JSON objects, where each object represents another View Controller (optional)
+
+Note that, while `Hierarchy` will return only one JSON object (representing the Root View Controller), this object may contain several more objects due to the root View Controller having child View Controllers.
+
+#### CurrentlyAnalyzedView
+`CurrentlyAnalayzedView` displays the current View hierarchy *only* for the top-most View Controller of your application. This hierarchy is the list of Views that will be analyzed by Attest for your application's current screen state. Each View is represented by one JSON object and has the attributes detailed below.
+
+- **class:** The View's class
+- **frame:** The View's frame, in on-screen coordinates
+- **text:** The View's text (optional)
+- **backgroundColor:** the View's background color (optional)
+- **subviews:** An array of JSON objects, where each object represents a subview of this View (optional)
+
+Similar to `Hierarchy`, `CurrentlyAnalayzedView` also contains only one JSON object, representing the root View of the top-most View Controller. This object will contain several more objects due to the root View having multiple subviews.
+
+#### Example
+```
+{
+  "Hierarchy" : {
+    "className" : "AppName.ViewControllerClass",
+    "childViewControllers" : [
+      {
+        "className" : "AppName.CustomViewControllerClass",
+        "title" : ""
+      }
+    ]
+  },
+  "CurrentlyAnalyzedView" : {
+    "view" : {
+      "class" : "UIView",
+      "subviews" : [
+         <More View Objects>
+      ],
+      "frame" : "(0.0, 0.0, 375.0, 667.0)",
+      "background color" : "UIExtendedGrayColorSpace 1 1"
+    },
+    "className" : "AppName.CustomViewController",
+    "title" : ""
+  }
+}
+```
+
+### /api/hierarchy/ - * Retrieve the View Hierarchy as XML
+`/api/hierarchy` grabs the application's root View and returns XML based on the view hierarchy.
+
+Each XML object may have many attributes. All possible attributes are listed below.
+- **Class Name**: View's class type
+- **accessibilityIdentifier**: The accessibility identifier of the View -- Attest automatically adds an accessibilityIdentifier if one is not exist
+- **isAccessibilityElement**: `true` if View is marked as an accessibilityElement; `false` otherwise
+
+### /api/highlight/* - Highlight a View in Your Application
+[http://localhost:48485/api/highlight/*](http://localhost:48485/api/highlight/*)
+
+Attest has the capability of highlighting accessibility violations in your application while running Integrated tests. An example of this can be found [here](https://github.com/dequelabs/Worldspace-for-iOS/blob/e002139f9a9dbec58c17905e31d59ce0c8676dcb/AttestiOSAppUITests/DemoUITest.swift#L25).
+
+`/api/highlight/*` puts a colorful border around the view with the matching accessibility identifier. If it cannot find a view with a matching id, it does nothing. It returns an empty JSON object. Use `/api/remove_highlight` to remove the highlight added.
+
+#### Parameters
+- id: the accessibilityIdentifier of the view on-screen.
+
+#### Example
+Visiting [http://localhost:48485/api/highlight/PoorBackgroundAlpha_ColorContrast](http://localhost:48485/api/highlight/PoorBackgroundAlpha_ColorContrast) in the Color Contrast demo will highlight the second example of poor Color Contrast.
+
+### /api/remove_highlight - Remove All Highlighting Currently On-Screen
+Use `/api/remove_highlight` after using `/api/highlight/` to remove the highlight added to your application. This REST endpoint searches for and removes the first instance of a highlight on a view. It returns an empty JSON object.
+
+#### Example
+Visiting [http://localhost:48485/api/remove_highlight](http://localhost:48485/api/remove_highlight) after highlighting using `/api/highlight/` will remove the highlight from a view.
+
+An example can also be found [here](https://github.com/dequelabs/Worldspace-for-iOS/blob/e002139f9a9dbec58c17905e31d59ce0c8676dcb/AttestiOSAppUITests/DemoUITest.swift#L42)
+
+### /api/screenshot.html - * Explore the View Hierarchy Interactively
+`/api/screenshot.html` captures the current screen of your application and returns an HTML file containing this screenshot, along with an XML version of the view hierarchy. This HTML file can be saved and used outside of your current developer session! If opened in a web browser, you can use the "Inspect Element" option that many browsers support to interact with an XML version of your app's screen. If you wish to only retrieve the XML without a screenshot, see `/api/hierarchy`.
