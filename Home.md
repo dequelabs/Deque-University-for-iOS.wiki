@@ -29,7 +29,7 @@ Add our Framework to your existing test process. Access our Automated API and an
 
 `Attest.that(someRootView).isAccessible()`
 
-into your existing test cases each time your curious about the state of that view's, or that view's childrens', Accessibility.
+into your existing test cases each time you're curious about the state of that view's, or that view's childrens', Accessibility.
 
 <p align="center">
   <img src="https://rawgit.com/dequelabs/Deque-University-for-iOS/master/screenshots/attest_api_arch_diagram.png" width="250" alt="Side By side menu and Color Contrast example.">
