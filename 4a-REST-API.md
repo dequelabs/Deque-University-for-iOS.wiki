@@ -127,13 +127,25 @@ Similar to `Hierarchy`, `CurrentlyAnalayzedView` also contains only one JSON obj
 
 Each XML object may have many attributes. All possible attributes are listed below.
 - **Class Name**: View's class type
-- **accessibilityIdentifier**: The accessibility identifier of the View -- Attest automatically adds an accessibilityIdentifier if one does not exist
+- **accessibilityIdentifier**: accessibility identifier of the View -- Attest automatically adds an accessibilityIdentifier if one does not exist
 - **isAccessibilityElement**: `true` if View is marked as an accessibilityElement; `false` otherwise
+- **frame**: View's bounds, in on-screen coordinates
+- **backgroundColor**: View's background color, as a hex code
+- **text**: any text the View has (optional)
 
+####Example
+```XML
+<UIWindow accessibilityIdentifier="DequeAddedID_0" isAccessibilityElement="false" frame="(0.0, 0.0, 320.0, 568.0)" backgroundColor="#ff000000" style="position: fixed; left: 0.0%; top: 0.0%; width: 100.0%; height: 100.0%">
+    <UIView accessibilityIdentifier="DequeAddedID_1" isAccessibilityElement="false" frame="(0.0, 0.0, 320.0, 568.0)" backgroundColor="#ffffffff" style="position: fixed; left: 0.0%; top: 0.0%; width: 100.0%; height: 100.0%">
+        <UILabel accessibilityIdentifier="DequeAddedID_2" isAccessibilityElement="true" frame="(139.0, 50.0, 42.0, 20.5)" backgroundColor="#00000000" text="Label" textColor="#ff000000" class=talkback style="position: fixed; left: 43.4%; top: 8.8%; width: 13.1%; height: 3.6%">
+        </UILabel>
+    </UIView>
+</UIWindow>
+```
 ### /api/highlight/* - Highlight a View in Your Application
 [http://localhost:48485/api/highlight/*](http://localhost:48485/api/highlight/*)
 
-Attest has the capability of highlighting accessibility violations in your application while running Integrated tests. An example of this can be found [here](https://github.com/dequelabs/Worldspace-for-iOS/blob/e002139f9a9dbec58c17905e31d59ce0c8676dcb/AttestiOSAppUITests/DemoUITest.swift#L25).
+Attest has the capability of highlighting accessibility violations in your application while running Integrated tests. An example of this can be found [here](https://github.com/dequelabs/Deque-University-for-iOS/blob/b7fb50dcad933e2a45a7a5b99ea0f7f1474bb8b8/DequeUniversityForIOSUITests/DemoUITest.swift#L35).
 
 `/api/highlight/*` puts a colorful border around the view with the matching accessibility identifier. If it cannot find a view with a matching id, it does nothing. It returns an empty JSON object. Use `/api/remove_highlight` to remove the highlight added.
 
@@ -149,7 +161,7 @@ Use `/api/remove_highlight` after using `/api/highlight/` to remove the highligh
 #### Example
 Visiting [http://localhost:48485/api/remove_highlight](http://localhost:48485/api/remove_highlight) after highlighting using `/api/highlight/` will remove the highlight from a view.
 
-An example can also be found [here](https://github.com/dequelabs/Worldspace-for-iOS/blob/e002139f9a9dbec58c17905e31d59ce0c8676dcb/AttestiOSAppUITests/DemoUITest.swift#L42)
+An example can also be found [here](https://github.com/dequelabs/Deque-University-for-iOS/blob/b7fb50dcad933e2a45a7a5b99ea0f7f1474bb8b8/DequeUniversityForIOSUITests/DemoUITest.swift#L52).
 
 ### /api/screenshot.html - * Explore the View Hierarchy Interactively
-`/api/screenshot.html` captures the current screen of your application and returns an HTML file containing this screenshot, along with an XML version of the view hierarchy. This HTML file can be saved and used outside of your current developer session! If opened in a web browser, you can use the "Inspect Element" option that many browsers support to interact with an XML version of your app's screen. If you wish to only retrieve the XML without a screenshot, see `/api/hierarchy`.
+`/api/screenshot.html` captures the current screen of your application and returns an HTML file containing this screenshot, along with an XML version of the view hierarchy. This HTML file can be saved and used outside of your current developer session! If opened in a web browser, you can use the "Inspect Element" option that many browsers support to interact with an XML version of your app's screen. If you wish to only retrieve the XML without a screenshot, see `/api/hierarchy`. Please see [the README](https://github.com/dequelabs/Deque-University-for-iOS#new-feature---share-screenshots-with-xml) for more information.
