@@ -31,7 +31,7 @@ Each object contains several attributes that are described in detail below.
 Additionally, any information that the Rule used about the View will be displayed here, as custom attributes. 
 
 #### Example
-```
+```JSON
 {
     "Totals" : {
         "<Rule Id>" : {
