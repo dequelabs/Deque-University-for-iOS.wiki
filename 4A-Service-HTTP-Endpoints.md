@@ -6,7 +6,7 @@ You can view the same Attest results in many different formats using our REST AP
 
 ### Attach the Service to your Application
 
-In order to use the REST API, you first have to [start the WorldSpace Attest HTTP Server](https://github.com/dequelabs/Deque-University-for-iOS/blob/b7fb50dcad933e2a45a7a5b99ea0f7f1474bb8b8/DequeUniversityForIOS/AppDelegate.swift#L21) in your AppDelegate file.
+In order to use the HTTP Service, you first have to [attach the WorldSpace Attest HTTP Server to your application](https://github.com/dequelabs/Deque-University-for-iOS/blob/b7fb50dcad933e2a45a7a5b99ea0f7f1474bb8b8/DequeUniversityForIOS/AppDelegate.swift#L21).
 
 ### Connect to your Device
 
