@@ -28,7 +28,6 @@ Many REST Endpoints are only available in the full version of the Attest Framewo
 Attest can return results in many different formats after doing an accessibility analysis of the current screen. You can use this REST endpoint to retrieve the results in a flat JSON structure.
 
 ### [/api/axe_results](https://rawgit.com/dequelabs/Deque-University-for-iOS/master/docs/axe_results.json) -Accessibility Report as Axe Structure
-[http://localhost:48485/api/axe_results](http://localhost:48485/api/axe_results)
 
 This REST Endpoint will run Attest on the current screen of your app and return results in the aXe Result format. More information about the aXe Result format can be found [here](https://github.com/dequelabs/axe-core/blob/develop/doc/API.md#section-2-api-reference).
 
