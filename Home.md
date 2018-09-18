@@ -17,7 +17,7 @@ There are two primary ways you can utlize Attest in your application.
 ## Using Attest iOS 
 ### As an Embedded Service at Run Time
 
-Embed the framework into **debug builds** of your application to gain access to Accessibility Reports in browser. Simply hit our service on your device and gain access to Accessibility Reports, Screenshots, and XML hierarchy of the current state of your application in Browser. [Check out the REST API and different debugging endpoints.](https://github.com/dequelabs/Deque-University-for-iOS/wiki/4a-REST-API)
+Embed the framework into **debug builds** of your application to gain access to Accessibility Reports in browser. Simply hit our service on your device and gain access to Accessibility Reports, Screenshots, and XML hierarchy of the current state of your application in Browser. 
 
 <p align="center">
   <img src="https://rawgit.com/dequelabs/Deque-University-for-iOS/master/screenshots/attest_manual_arch_diagram.png" width="500" alt="Side By side menu and Color Contrast example.">
