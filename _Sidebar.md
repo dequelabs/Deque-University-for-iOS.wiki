@@ -1,4 +1,4 @@
-[Attest iOS Framework Documentation](https://github.com/dequelabs/Deque-University-for-iOS/wiki)
+# [Attest iOS Framework Documentation](https://github.com/dequelabs/Deque-University-for-iOS/wiki)
 * [What is Attest iOS](https://github.com/dequelabs/Deque-University-for-iOS/wiki/0.1-What-is-Attest)
 * [Getting Started](https://github.com/dequelabs/Deque-University-for-iOS/wiki/0.2-Getting-Started)
 * [Project Integration](https://github.com/dequelabs/Deque-University-for-iOS/wiki/1---Build-Into-Your-Project)
