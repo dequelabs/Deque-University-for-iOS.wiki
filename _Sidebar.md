@@ -1,1 +1,1 @@
-* [Attest iOS Framework Documentation] (https://github.com/dequelabs/Deque-University-for-iOS/wiki)
+* [Attest iOS Framework Documentation](https://github.com/dequelabs/Deque-University-for-iOS/wiki)
