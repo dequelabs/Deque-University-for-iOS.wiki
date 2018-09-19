@@ -9,6 +9,7 @@
   * [Upgrade to Full Version](https://github.com/dequelabs/Deque-University-for-iOS/wiki/2---Upgrading-to-Full-Version)
   * [CocoaPods Support](https://github.com/dequelabs/Deque-University-for-iOS/wiki/6---CocoaPod-Support)
 * [Rules Engine](https://github.com/dequelabs/Deque-University-for-iOS/wiki/Rules-Engine)
+* [Against the Competition](https://github.com/dequelabs/Deque-University-for-iOS/wiki/Stacking-up-Attest)
 #### Features
 * [Run Time Analysis](https://github.com/dequelabs/Deque-University-for-iOS/wiki/4-HTTP-Service)
   * [HTTP Endpoints](https://github.com/dequelabs/Deque-University-for-iOS/wiki/4.1-HTTP-Endpoints)
