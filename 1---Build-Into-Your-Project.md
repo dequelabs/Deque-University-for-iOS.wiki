@@ -1,6 +1,6 @@
 The Attest.framework is an iOS Framework. This project fetches and places this Framework directly into your project. 
 
-> Main Project Navigation > DequeUniversityForIOS > Attest.framework
+> Main Project Navigation > Deque-University-For-iOS > Attest.framework
 
 You can also incorporate our "CurlFramework" shell script into your build process. An example of how to do this can be found in the **Build Phases** for the AttestiOSApp target.
 
