@@ -8,7 +8,7 @@ By utilizing our service you get access to powerful Accessibility Debugging tool
 Here you can see that we have grabbed a screenshot from our Demo Application with the Accessibility Hierarchy next to it in Chrome Developer Tools.
 
 <p align="center">
-  <img src="https://cdn.rawgit.com/dequelabs/Deque-University-for-iOS/4acf512c/screenshots/Attest_XML.png" width="900" alt="Side By side menu and Color Contrast example.">
+  <img src="https://cdn.rawgit.com/dequelabs/Deque-University-for-iOS/4acf512c/screenshots/Attest_XML.png" width="800" alt="Side By side menu and Color Contrast example.">
 </p>
 
 ### Try It
