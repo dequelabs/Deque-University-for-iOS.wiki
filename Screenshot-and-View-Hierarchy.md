@@ -5,7 +5,13 @@ By utilizing our service you get access to powerful Accessibility Debugging tool
 - Accessibility Focusable Elements are highlighted as you explore the screenshot.
 - Saving screenshots is as easy as exporting and saving the html file!
 
-Try it out! 
+Here you can see that we have grabbed a screenshot from our Demo Application with the Accessibility Hierarchy next to it in Chrome Developer Tools.
+
+<p align="center">
+  <img src="https://cdn.rawgit.com/dequelabs/Deque-University-for-iOS/4acf512c/screenshots/Attest_XML.png" width="900" alt="Side By side menu and Color Contrast example.">
+</p>
+
+### Try It
 
 - [Open your Browsers DevTools](https://support.airtable.com/hc/en-us/articles/232313848-How-to-open-the-developer-console) (Ex: CMD + ALT + J on Mac and Chrome)
 - Open the link below
