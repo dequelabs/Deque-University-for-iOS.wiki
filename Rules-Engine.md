@@ -6,12 +6,13 @@ Attest for iOS comes along with Deque's state of the art rules engine. As with a
 
 Below is an outline and short description of each of our rules and what it is each rules is looking for.
 
-## Rule Short Name - Impact - Success Criteria
-A short Description of the rule.
+## Active Control Name - Critical - [WCAG 4.1.2](https://www.w3.org/TR/WCAG21/#name-role-value)
+Ensures that Active Controls have an Accessible Name.
 ### Failing Cases
-* A scenario that makes the rule fail.
+* A Button with no text and no Accessibility Label.
 ### Passing Cases
-* A scenario that is considered passing.
+* A Button has text.
+* A Button with an image has an Accessibility Label.
 
 ## Colliding Controls - Critical - Platform Guideline
 Bounds of Active Controls should not intersect.
