@@ -21,26 +21,3 @@ Try it out!
 - Explore the hiearchy of your application in DevTools Elements panel.
 
 [A sample screen capture from Deque University for iOS.](https://cdn.rawgit.com/dequelabs/Deque-University-for-iOS/708e1896/screenshots/screenshot.html)
-
-## Features
-
-### HTTP Service to Analyze Run Time Application
-
-Analyze the run time state of your application and guarantee you're analyzing the content that the user sees! Modern mobile applications are built on Dynamic content. By the time your layouts are rendered on device they have gone through layer upon layer of Swift Code and other dynamic changes. Use our HTTP Service to analyze your application AS IT IS RENDERED in real time.
-
-### Automated API
-
-Run our accessibility engine against your Unit and UI Integration tests to save developer time and ensure a baseline level of accessibility with minimal developer effort. Don't risk sending out inaccessible code, build our tests into your continuous integration suite.
-
-### Advanced Debugging Tools
-
-Use our service to see screenshots and share them amongst your team allowing your QA, Accessibility and Development teams to communicate clearly about the state of the application as Accessibility Violations are found. No more need to share re-creation instructions, just send the entire View and View hierarchy over with reports. TRY IT NOW!
-
-Try it out! 
-
-- [Open your Browsers DevTools](https://support.airtable.com/hc/en-us/articles/232313848-How-to-open-the-developer-console) (Ex: CMD + ALT + J on Mac and Chrome)
-- Open the link below
-- Resize your viewport so that the image looks proportionate.
-- Explore the hiearchy of your application in DevTools Elements panel.
-
-[A sample screen capture from Deque University for iOS.](https://cdn.rawgit.com/dequelabs/Deque-University-for-iOS/708e1896/screenshots/screenshot.html)
