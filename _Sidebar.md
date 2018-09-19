@@ -3,6 +3,7 @@
 * [Getting Started](https://github.com/dequelabs/Deque-University-for-iOS/wiki/0.2-Getting-Started)
   * [Project Integration](https://github.com/dequelabs/Deque-University-for-iOS/wiki/1---Build-Into-Your-Project)
   * [Upgrade to Full Version](https://github.com/dequelabs/Deque-University-for-iOS/wiki/2---Upgrading-to-Full-Version)
+  * [CocoaPods Support](https://github.com/dequelabs/Deque-University-for-iOS/wiki/6---CocoaPod-Support)
 
 ### Features
 * [Run Time Analysis](https://github.com/dequelabs/Deque-University-for-iOS/wiki/4-HTTP-Service)
@@ -11,6 +12,5 @@
     * [Debug](https://github.com/dequelabs/Deque-University-for-iOS/wiki/4.1.1--Audit-Result)
   * [External Tools](https://github.com/dequelabs/Deque-University-for-iOS/wiki/4.2-External-Tools)
 * [Automated API](https://github.com/dequelabs/Deque-University-for-iOS/wiki/3-Automated-API)
-* [CocoaPods Support](https://github.com/dequelabs/Deque-University-for-iOS/wiki/6---CocoaPod-Support)
 
 ### [Free Trial](https://github.com/dequelabs/Deque-University-for-iOS/wiki/5---Free-Trial-Signup)
