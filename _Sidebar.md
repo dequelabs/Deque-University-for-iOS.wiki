@@ -5,7 +5,7 @@
   * [Upgrade to Full Version](https://github.com/dequelabs/Deque-University-for-iOS/wiki/2---Upgrading-to-Full-Version)
 
 ### Features
-* [HTTP Service](https://github.com/dequelabs/Deque-University-for-iOS/wiki/4-HTTP-Service)
+* [Run Time Analysis](https://github.com/dequelabs/Deque-University-for-iOS/wiki/4-HTTP-Service)
   * [HTTP Endpoints](https://github.com/dequelabs/Deque-University-for-iOS/wiki/4.1-HTTP-Endpoints)
     * [Audit Results](https://github.com/dequelabs/Deque-University-for-iOS/wiki/4.1.1--Audit-Result)
     * [Debug](https://github.com/dequelabs/Deque-University-for-iOS/wiki/4.1.1--Audit-Result)
