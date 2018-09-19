@@ -6,8 +6,6 @@ Attest for iOS comes along with Deque's state of the art rules engine. As with a
 
 Below is an outline and short description of each of our rules and what it is each rules is looking for.
 
-## Summary Table
-
 | Rule Name            | Accessibility Tool          | Success Criteria   | App Version |
 |----------------------|-----------------------------|--------------------|-------------|
 | Active Control Name  | VoiceOver                   | WCAG 4.1.2         | 1.3         |
