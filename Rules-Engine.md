@@ -79,9 +79,9 @@ The accessibility frame for a control must encompass the control.
 ## Nested A11y Elements - Critical - [WCAG 2.1.1](https://www.w3.org/TR/WCAG21/#keyboard)
 Accessibility Elements should not be nested together.
 ### Failing Cases
-* Two Active Controls are within a view marked as an Accessibility Element.
+* Two Active Controls are within a VoiceOver-focusable view.
 ### Passing Cases
-* One Active Control is within a view marked as an Accessibility Element.
+* One Active Control is within a VoiceOver-focusable view.
 
 ## Touch Target Size - Serious - Platform Guideline
 Ensures Active Controls are large enough, per iOS accessibility guidelines.
