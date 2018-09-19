@@ -12,7 +12,7 @@ Attach a simple service to your application and view accessibility analysis resu
 Notice the Color Contrast issue highlighted in the screenshot below.
 
 <p align="center">
-  <img src="/screenshots/Attest_demo.png" width="800" alt="Screenshot of an emulator next to Attest Results display in browser.">
+  <img src="https://cdn.rawgit.com/dequelabs/Deque-University-for-iOS/5dd36d32/screenshots/Attest_demo.png" width="800" alt="Screenshot of an emulator next to Attest Results display in browser.">
 </p>
 
 ### Automated API 
@@ -24,7 +24,7 @@ Utilize our automated testing API to get accessibility results from your UI Test
 - Simply print out an Accessibility Report for that View.
 
 <p align="center">
-  <img src="/screenshots/Attest_automated.png" width="800" alt="Screenshot of an emulator next to XCode showing an Attest Accessibility Report.">
+  <img src="https://cdn.rawgit.com/dequelabs/Deque-University-for-iOS/5dd36d32/screenshots/Attest_automated.png" width="800" alt="Screenshot of an emulator next to XCode showing an Attest Accessibility Report.">
 </p>
 
 ### Advanced Accessibility Debugging Tools
@@ -33,5 +33,5 @@ Get a screenshot along with the current hierarchy of elements delivered to Assis
 speed up remediation and help you understand why various Accessibility Issues are occuring. 
 
 <p align="center">
-  <img src="/screenshots/Attest_XML.png" width="800" alt="Screenshot of an emulator next to a browser with Chrome DevTools showing the views Accessibility Hierarchy.">
+  <img src="https://cdn.rawgit.com/dequelabs/Deque-University-for-iOS/5dd36d32/screenshots/Attest_XML.png" width="800" alt="Screenshot of an emulator next to a browser with Chrome DevTools showing the views Accessibility Hierarchy.">
 </p>
