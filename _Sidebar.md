@@ -11,7 +11,7 @@
 * [Rules Engine](https://github.com/dequelabs/Deque-University-for-iOS/wiki/Rules-Engine)
 * [Alternatives to Attest](https://github.com/dequelabs/Deque-University-for-iOS/wiki/Stacking-up-Attest)
 #### Features
-* [Run Time Analysis](https://github.com/dequelabs/Deque-University-for-iOS/wiki/4-HTTP-Service)
+* [Runtime Analysis](https://github.com/dequelabs/Deque-University-for-iOS/wiki/4-HTTP-Service)
   * [HTTP Endpoints](https://github.com/dequelabs/Deque-University-for-iOS/wiki/4.1-HTTP-Endpoints)
     * [Audit Results](https://github.com/dequelabs/Deque-University-for-iOS/wiki/4.1.1--Audit-Result)
     * [Debug](https://github.com/dequelabs/Deque-University-for-iOS/wiki/4.1.1--Audit-Result)
