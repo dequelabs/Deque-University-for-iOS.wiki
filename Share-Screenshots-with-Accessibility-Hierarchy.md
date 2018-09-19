@@ -9,8 +9,7 @@ By utilizing our service you get access to powerful Accessibility Debugging tool
   <img src="https://rawgit.com/dequelabs/Deque-University-for-iOS/master/screenshots/Attest_XML.png" width="800" alt="Mobile App Screenshot next to the iOS Accessibility View Hierarchy.">
 </p>
 
-Try it out! 
-
+### TRY IT OUT
 - [Open your Browsers DevTools](https://support.airtable.com/hc/en-us/articles/232313848-How-to-open-the-developer-console) (Ex: CMD + ALT + J on Mac and Chrome)
 - Open the link below
 - Resize your viewport so that the image looks proportionate.
