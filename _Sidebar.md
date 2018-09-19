@@ -10,7 +10,7 @@
   * [HTTP Endpoints](https://github.com/dequelabs/Deque-University-for-iOS/wiki/4.1-HTTP-Endpoints)
     * [Audit Results](https://github.com/dequelabs/Deque-University-for-iOS/wiki/4.1.1--Audit-Result)
     * [Debug](https://github.com/dequelabs/Deque-University-for-iOS/wiki/4.1.1--Audit-Result)
-  * [External Tools](https://github.com/dequelabs/Deque-University-for-iOS/wiki/4.2-External-Tools)
+  * [Other Automation Frameworks](https://github.com/dequelabs/Deque-University-for-iOS/wiki/4.2-External-Tools)
 * [Automated API](https://github.com/dequelabs/Deque-University-for-iOS/wiki/3-Automated-API)
 * [Debugging Tools](https://github.com/dequelabs/Deque-University-for-iOS/wiki/Screenshot-with-A11y-Hierarchy)
 
