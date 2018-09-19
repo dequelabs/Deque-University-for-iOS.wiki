@@ -16,7 +16,7 @@ A short Description of the rule.
 ## Colliding Controls - Critical - Platform Guideline
 Bounds of Active Controls should not intersect.
 ### Failing Cases
-* Two Actionable Controls overlap one another
+* Two Actionable Controls overlap one another.
 ### Passing Cases
-* Elements do not overlap
-* Exceptions for various special controls
+* Elements do not overlap.
+* Exceptions for various special controls.
