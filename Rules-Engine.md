@@ -7,11 +7,14 @@ Attest for iOS comes along with Deque's state of the art rules engine. As with a
 Below is an outline and short description of each of our rules and what it is each rules is looking for.
 
 ## Rule Short Name - Impact - Success Criteria
+A short Description of the rule.
+### Failing Cases
+* A scenario that makes the rule fail.
+### Passing Cases
+* A scenario that is considered passing.
 
 ## Colliding Controls - Critical - Platform Guideline
-
 Bounds of Active Controls should not intersect.
-
 ### Failing Cases
 * Two Actionable Controls overlap one another
 ### Passing Cases
