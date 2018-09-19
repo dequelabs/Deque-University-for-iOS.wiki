@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://rawgit.com/dequelabs/Worldspace-for-iOS/master/AttestiOSApp/Media.xcassets/AppIcon.appiconset/AppIcon_114.png" width="100" alt="Side By side menu and Color Contrast example.">
+  <img src="https://rawgit.com/dequelabs/Worldspace-for-iOS/master/AttestiOSApp/Media.xcassets/AppIcon.appiconset/AppIcon_114.png" width="100" alt="Attest Logo">
 </p>
 
 #### [Attest iOS](https://github.com/dequelabs/Deque-University-for-iOS/wiki)
