@@ -30,7 +30,7 @@ Utilize our automated testing API to get accessibility results from your UI Test
 ### Advanced Accessibility Debugging Tools
 
 Get a screenshot along with the current hierarchy of elements delivered to Assistive Technologies. This can
-speed up remediation and help you understand why various Accessibility Issues are occuring. 
+speed up remediation and help you understand why various Accessibility Issues are occurring. 
 
 <p align="center">
   <img src="https://cdn.rawgit.com/dequelabs/Deque-University-for-iOS/5dd36d32/screenshots/Attest_XML.png" width="800" alt="Screenshot of an emulator next to a browser with Chrome DevTools showing the views Accessibility Hierarchy.">
