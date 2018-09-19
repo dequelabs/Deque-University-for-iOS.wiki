@@ -4,28 +4,21 @@ Attest for iOS comes along with Deque's state of the art rules engine. As with a
 * WCAG Accessibility Compliance
 * Straight Forward Remediation Advice
 
+| Rule Name            | Accessibility Tool          | Success Criteria   | App Version |
+|----------------------|-----------------------------|--------------------|-------------|
+| Active Control Name  | VoiceOver                   | WCAG 4.1.2         | 1.3         |
+| Colliding Controls   | System                      | Platform Guideline | 1.3         |
+| Colliding Views      | System                      | Best Practice      | 1.3         |
+| Color Contrast       | System                      | WCAG 4.1.2         | 1.3         |
+| Conflicting Traits   | System                      | Platform Guideline | 1.3         |
+| Dynamic Type         | System                      | WCAG 1.4.4         | 1.3         |
+| Focusable Text       | VoiceOver                   | WCAG 4.1.2         | 1.3         |
+| ImageView Name       | VoiceOver                   | WCAG 1.1.1         | 1.3         |
+| In Highlight         | VoiceOver                   | Best Practice      | 1.3         |
+| Nested A11y Elements | VoiceOver, Keyboard, System | WCAG 2.1.1         | 1.3         |
+| Touch Target Size    | System                      | Platform Guideline | 1.3         |
+
 Below is an outline and short description of each of our rules and what it is each rules is looking for.
-
-| Rule Name      | Accessibility Tool | Success Criteria | App Version |
-|----------------|--------------------|------------------|-------------|
-| Active Control Name | VoiceOver   | WCAG 4.1.2       | 1.3         |
-|Nested Active Elements| Switch Control| WCAG 2.1.1       | 1.1         |
-| Touch Target Size | All           | Platform Violation      | 1.1         |
-|Nested Active Elements| Switch Control| WCAG 2.1.1       | 1.1         |
-| Touch Target Size | All           | Platform Violation      | 1.1         |
-|Nested Active Elements| Switch Control| WCAG 2.1.1       | 1.1         |
-| Touch Target Size | All           | Platform Violation      | 1.1         |
-|Nested Active Elements| Switch Control| WCAG 2.1.1       | 1.1         |
-| Touch Target Size | All           | Platform Violation      | 1.1         |
-| Color Contrast | All                | WCAG 1.4.3       | 1.1         |
-| Edit Text      | TalkBack           | Best Practice    | 1.1         |
-| Image Views    | TalkBack           | WCAG 1.1.1       | 1.1         |
-| Informative Views | TalkBack        | Platform Violation| 1.1         |
-| Labels         | TalkBack           | Platform Violation| 1.1         |
-|Nested Active Elements| Switch Control| WCAG 2.1.1       | 1.1         |
-| Touch Target Size | All           | Platform Violation      | 1.1         |
-
-More information is below.
 
 ## Active Control Name - Critical - [WCAG 4.1.2](https://www.w3.org/TR/WCAG21/#name-role-value)
 Ensures that Active Controls have an Accessible Name.
