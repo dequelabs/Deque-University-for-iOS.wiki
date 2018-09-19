@@ -11,7 +11,6 @@
     * [Debug](https://github.com/dequelabs/Deque-University-for-iOS/wiki/4.1.1--Audit-Result)
   * [External Tools](https://github.com/dequelabs/Deque-University-for-iOS/wiki/4.2-External-Tools)
 * [Automated API](https://github.com/dequelabs/Deque-University-for-iOS/wiki/3-Automated-API)
-
-[CocoaPods Support](https://github.com/dequelabs/Deque-University-for-iOS/wiki/6---CocoaPod-Support)
+* [CocoaPods Support](https://github.com/dequelabs/Deque-University-for-iOS/wiki/6---CocoaPod-Support)
 
 [Free Trial Signup](https://github.com/dequelabs/Deque-University-for-iOS/wiki/5---Free-Trial-Signup)
