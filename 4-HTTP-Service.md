@@ -1,4 +1,6 @@
-Attaching our HTTP Service to debug builds of your application provides access to some powerful debugging and accessibility analysis tools. You get access to:
+Analyze your application at run time to avoid missing accessibility problems caused by complex code interactions. 
+
+Attaching our HTTP Service to debug builds of your application provides access to some powerful debugging and accessibility analysis tools, that help you debug the run time state of your application. You get access to:
 
 * Accessibility Analysis of your current view.
 * Screenshots with XML Hierarchy for debugging.
