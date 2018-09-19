@@ -16,6 +16,6 @@
     * [Debug](https://github.com/dequelabs/Deque-University-for-iOS/wiki/4.1.1--Audit-Result)
   * [QA Integration](https://github.com/dequelabs/Deque-University-for-iOS/wiki/4.2-External-Tools)
 * [Accessibility Testing API](https://github.com/dequelabs/Deque-University-for-iOS/wiki/3-Automated-API)
-* [Debugging Tools](https://github.com/dequelabs/Deque-University-for-iOS/wiki/Screenshot-with-A11y-Hierarchy)
+* [Debugging Tools](https://github.com/dequelabs/Deque-University-for-iOS/wiki/Share-Screenshots-with-Accessibility-Hierarchy)
 
 #### [Free Trial](https://github.com/dequelabs/Deque-University-for-iOS/wiki/5---Free-Trial-Signup)
