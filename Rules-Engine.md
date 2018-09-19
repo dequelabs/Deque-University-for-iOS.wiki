@@ -4,6 +4,10 @@ Attest for iOS comes along with Deque's state of the art rules engine. As with a
 * WCAG Accessibility Compliance
 * Straight Forward Remediation Advice
 
+Below is an outline and short description of each of our rules and what it is each rules is looking for.
+
+### Summary Table
+
 | Rule Name            | Accessibility Tool          | Success Criteria   | App Version |
 |----------------------|-----------------------------|--------------------|-------------|
 | Active Control Name  | VoiceOver                   | WCAG 4.1.2         | 1.3         |
@@ -17,8 +21,6 @@ Attest for iOS comes along with Deque's state of the art rules engine. As with a
 | In Highlight         | VoiceOver                   | Best Practice      | 1.3         |
 | Nested A11y Elements | VoiceOver, Keyboard, System | WCAG 2.1.1         | 1.3         |
 | Touch Target Size    | System                      | Platform Guideline | 1.3         |
-
-Below is an outline and short description of each of our rules and what it is each rules is looking for.
 
 ## Active Control Name - Critical - [WCAG 4.1.2](https://www.w3.org/TR/WCAG21/#name-role-value)
 Ensures that Active Controls have an Accessible Name.
