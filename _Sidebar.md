@@ -18,4 +18,4 @@
 * [Accessibility Testing API](https://github.com/dequelabs/Deque-University-for-iOS/wiki/3-Automated-API)
 * [Debugging Tools](https://github.com/dequelabs/Deque-University-for-iOS/wiki/Screenshot-with-A11y-Hierarchy)
 
-### [Free Trial](https://github.com/dequelabs/Deque-University-for-iOS/wiki/5---Free-Trial-Signup)
+#### [Free Trial](https://github.com/dequelabs/Deque-University-for-iOS/wiki/5---Free-Trial-Signup)
