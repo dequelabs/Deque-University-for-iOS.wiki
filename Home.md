@@ -4,20 +4,34 @@ This Wiki is THE BEST source of documentation for Deque's Attest for iOS Accessi
 
 The free version provides full access to our Color Contrast analysis rule and the total number of violations found. However, details for the rest of the rules is hidden. [Contact a Deque representative](https://www.deque.com/company/contact/) if you are interested in licensing the full version of the product.
 
-## New Feature - Share Screenshots with XML!
+[New Feature - Share Screenshots with XML!](https://github.com/dequelabs/Deque-University-for-iOS/wiki/Share-Screenshots-with-Accessibility-Hierarchy)
 
-By utilizing our service you get access to powerful Accessibility Debugging tools. 
+### View Results in Browser
 
-- Easily Grab screenshots of your application.
-- Screenshots include accessibility hierarchy information.
-- Accessibility Focusable Elements are highlighted as you explore the screenshot.
-- Saving screenshots is as easy as exporting and saving the html file!
+Attach a simple service to your application and view accessibility analysis results in Browser. 
+Notice the Color Contrast issue highlighted in the screenshot below.
 
-Try it out! 
+<p align="center">
+  <img src="/screenshots/Attest_demo.png" width="800" alt="Screenshot of an emulator next to Attest Results display in browser.">
+</p>
 
-- [Open your Browsers DevTools](https://support.airtable.com/hc/en-us/articles/232313848-How-to-open-the-developer-console) (Ex: CMD + ALT + J on Mac and Chrome)
-- Open the link below
-- Resize your viewport so that the image looks proportionate.
-- Explore the hiearchy of your application in DevTools Elements panel.
+### Automated API 
 
-[A sample screen capture from Deque University for iOS.](https://cdn.rawgit.com/dequelabs/Deque-University-for-iOS/708e1896/screenshots/screenshot.html)
+Utilize our automated testing API to get accessibility results from your UI Tests. Then within your tests you can
+
+- Highlight Results and capture screenshots.
+- Throw Exceptions for Critical Failures.
+- Simply print out an Accessibility Report for that View.
+
+<p align="center">
+  <img src="/screenshots/Attest_automated.png" width="800" alt="Screenshot of an emulator next to XCode showing an Attest Accessibility Report.">
+</p>
+
+### Advanced Accessibility Debugging Tools
+
+Get a screenshot along with the current hierarchy of elements delivered to Assistive Technologies. This can
+speed up remediation and help you understand why various Accessibility Issues are occuring. 
+
+<p align="center">
+  <img src="/screenshots/Attest_XML.png" width="800" alt="Screenshot of an emulator next to a browser with Chrome DevTools showing the views Accessibility Hierarchy.">
+</p>
