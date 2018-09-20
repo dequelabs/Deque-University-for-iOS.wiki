@@ -1,10 +1,10 @@
 By utilizing our service you get access to powerful Accessibility Debugging tools. 
 
-#### Get Screenshots of your Application At Runtime
+### Get Screenshots of your Application At Runtime
 
 Grabbing screenshots isn't new, but getting them in your browser feels very natural, especially for those without Xcode.
 
-#### Debug and Collaborate
+### Debug and Collaborate
 
 Save the generated HTML and share it with your development teams, saving time in having to provide complicated reproduction instructions for difficult to reproduce bugs.
 
