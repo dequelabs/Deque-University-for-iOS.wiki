@@ -4,6 +4,8 @@ By utilizing our service you get access to powerful Accessibility Debugging tool
 * Save interactive Screenshots of your Application during Test Runes.
 * Understand the root causes of Accessibility and UI Layout issues.
 
+http://localhost:48485/api/screenshot.html
+
 <p align="center">
   <a href="https://rawgit.com/dequelabs/Deque-University-for-iOS/master/screenshots/Attest_XML.png">
     <img src="https://rawgit.com/dequelabs/Deque-University-for-iOS/master/screenshots/Attest_XML.png" width="1000" alt="Mobile App Screenshot next to the iOS Accessibility View Hierarchy.">
