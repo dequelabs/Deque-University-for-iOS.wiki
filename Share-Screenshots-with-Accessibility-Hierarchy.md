@@ -11,8 +11,8 @@ By utilizing our service you get access to powerful Accessibility Debugging tool
 
 ### TRY IT OUT
 - [Open your Browsers DevTools](https://support.airtable.com/hc/en-us/articles/232313848-How-to-open-the-developer-console) (Ex: CMD + ALT + J on Mac and Chrome)
-- Open the link below
-- Resize your viewport so that the image looks proportionate.
+- Enable your browsers ability to emulate a mobile device.
+- Open the link below.
 - Explore the hiearchy of our application in DevTools Elements panel.
 
 [A sample screen capture from Deque University for iOS.](https://cdn.rawgit.com/dequelabs/Deque-University-for-iOS/708e1896/screenshots/screenshot.html)
