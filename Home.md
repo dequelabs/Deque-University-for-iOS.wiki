@@ -15,7 +15,7 @@ Notice the Color Contrast issue highlighted in the screenshot below.
   <img src="https://cdn.rawgit.com/dequelabs/Deque-University-for-iOS/5dd36d32/screenshots/Attest_demo.png" width="800" alt="Screenshot of an emulator next to Attest Results display in browser.">
 </p>
 
-### Automated API 
+### Deliver Continuously Using Our Automated API 
 
 Utilize our automated testing API to get accessibility results from your UI Tests. Then within your tests you can
 
@@ -27,7 +27,7 @@ Utilize our automated testing API to get accessibility results from your UI Test
   <img src="https://cdn.rawgit.com/dequelabs/Deque-University-for-iOS/5dd36d32/screenshots/Attest_automated.png" width="800" alt="Screenshot of an emulator next to XCode showing an Attest Accessibility Report.">
 </p>
 
-### Advanced Accessibility Debugging Tools
+### Share and Collaborate with Advanced Accessibility Debugging Tools
 
 Save time and collaborate with Accessibility Debugging Tools. Get a screenshot along with the current hierarchy of elements delivered to Assistive Technologies. This can speed up remediation and help you understand why various Accessibility Issues are occurring. It also allows you to **share** this information with those on your team that have Accessibility expertise.
 
