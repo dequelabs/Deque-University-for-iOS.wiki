@@ -8,7 +8,7 @@
   * [Project Integration](https://github.com/dequelabs/Deque-University-for-iOS/wiki/1---Build-Into-Your-Project)
   * [Upgrade to Full Version](https://github.com/dequelabs/Deque-University-for-iOS/wiki/2---Upgrading-to-Full-Version)
   * [CocoaPods Support](https://github.com/dequelabs/Deque-University-for-iOS/wiki/6---CocoaPod-Support)
-* [Rules Engine](https://github.com/dequelabs/Deque-University-for-iOS/wiki/Rules-Engine)
+* [Accessibility Analysis Engine](https://github.com/dequelabs/Deque-University-for-iOS/wiki/Rules-Engine)
 * [Alternatives to Attest](https://github.com/dequelabs/Deque-University-for-iOS/wiki/Stacking-up-Attest)
 #### Features
 * [Runtime Analysis](https://github.com/dequelabs/Deque-University-for-iOS/wiki/4-HTTP-Service)
