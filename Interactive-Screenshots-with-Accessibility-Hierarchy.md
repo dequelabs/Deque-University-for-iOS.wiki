@@ -20,7 +20,7 @@ By utilizing our service you get access to powerful Accessibility Debugging tool
 
 ### Then
 
-* Visit [this link](http://localhost:48485/api/screenshot.html) in your browser.
+* Visit http://localhost:48485/api/screenshot.html in your browser.
 * Use your browsers **Save Html** feature to share this info with your team.
 
 **OR**
