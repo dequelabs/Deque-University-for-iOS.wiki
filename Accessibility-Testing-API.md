@@ -1,4 +1,14 @@
-The same results you view in the web browser can be found by integrating the library into your automated test suite. 
+The same results you view in the web browser can be found by integrating the library into your automated test suite. Our automated API features a simple grammar, that will feel natural, and allow you to:
+
+* Control when tests are run on which Views.
+* Filter out violations you don't have time to fix yet.
+* Highlight errors and capture screenshots within CI and CD Environments.
+
+<p align="center">
+<a href="https://rawgit.com/dequelabs/Deque-University-for-iOS/master/screenshots/attest_api_arch_diagram.png">
+  <img src="https://rawgit.com/dequelabs/Deque-University-for-iOS/master/screenshots/attest_api_arch_diagram.png" width="250" alt="Side By side menu and Color Contrast example.">
+</a>
+</p>
 
 ## Unit Testing
 
