@@ -24,7 +24,9 @@ Utilize our automated testing API to get accessibility results from your UI Test
 - Simply print out an Accessibility Report for that View.
 
 <p align="center">
-  <img src="https://cdn.rawgit.com/dequelabs/Deque-University-for-iOS/5dd36d32/screenshots/Attest_automated.png" width="800" alt="Screenshot of an emulator next to XCode showing an Attest Accessibility Report.">
+  <a href="https://cdn.rawgit.com/dequelabs/Deque-University-for-iOS/5dd36d32/screenshots/Attest_automated.png">
+    <img src="https://cdn.rawgit.com/dequelabs/Deque-University-for-iOS/5dd36d32/screenshots/Attest_automated.png" width="800" alt="Screenshot of an emulator next to XCode showing an Attest Accessibility Report.">
+  </a>
 </p>
 
 ### Share and Collaborate with Advanced Accessibility Debugging Tools
