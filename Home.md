@@ -27,7 +27,7 @@ Save time and collaborate with Accessibility Debugging Tools. Get a screenshot a
   </a>
 </p>
 
-## Deliver Continuously Using Our Automated API 
+## Deliver Continuously Using the Automated API 
 
 Utilize our automated testing API to get accessibility results from your UI Tests. Then within your tests you can
 
