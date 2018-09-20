@@ -13,13 +13,13 @@ Our HTTP Service allows you to access Structured JSON Results of analysis. This 
 
 This REST Endpoint will run Attest on the current screen of your app and return results in the aXe Result format. More information about the aXe Result format can be found [here](https://github.com/dequelabs/axe-core/blob/develop/doc/API.md#section-2-api-reference).
 
-[TRY ON YOUR DEVICE](http://localhost:48485/api/axe_results)
+http://localhost:48485/api/axe_results
 
 ## Information about On-Screen View Hierarchy - [/api/debug](https://rawgit.com/dequelabs/Deque-University-for-iOS/master/docs/debug.json)
 
 Attest runs its Rule engine only on the top-most View Controller currently on-screen to avoid false positives with some of our Rules. You can use this REST endpoint to understand which View Controller is being analyzed, and what Views are scanned by Attest.
 
-[TRY ON YOUR DEVICE](http://localhost:48485/api/debug) **Full Version Only**
+http://localhost:48485/api/debug **Full Version Only**
 
 ### Totals
 `Totals` gives a summary of analysis results, by Rule. Each Rule summary is indexed by its RuleId, and has three attributes:
