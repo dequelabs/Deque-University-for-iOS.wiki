@@ -1,4 +1,4 @@
-You can use any external testing tool to ensure that your app is accessible. Below is an example with Calabash.
+You can use any external testing tool to ensure that your app is accessible. By utilizing our Rest Endpoints, third party automation frameworks like **Calabash** can get access to structured Accessibility results. These can then be parsed and utilized in Gherkin Step Definitions.
 
 NOTE: This code is not automatically tested with our CI Server, so it may be out-of-date at any point in time.
 
