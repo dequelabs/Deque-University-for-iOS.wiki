@@ -15,7 +15,7 @@ Save the generated HTML and share it with your development teams, saving time in
 </p>
 
 ### TRY IT OUT
-- [Open your Browsers DevTools](https://support.airtable.com/hc/en-us/articles/232313848-How-to-open-the-developer-console) (Ex: CMD + ALT + J on Mac and Chrome)
+- Open your Browsers DevTools (Ex: CMD + ALT + I on Mac and Chrome)
 - Enable your browsers ability to emulate a mobile device.
 - Open the link below.
 - Explore the hiearchy of our application in DevTools Elements panel.
