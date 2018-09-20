@@ -1,9 +1,16 @@
 By utilizing our service you get access to powerful Accessibility Debugging tools. 
 
-- Easily Grab screenshots of your application.
-- Screenshots include accessibility hierarchy information.
-- Accessibility Focusable Elements are highlighted as you explore the screenshot.
-- Saving screenshots is as easy as exporting and saving the html file!
+#### Get Screenshots of your Application At Runtime
+
+Grabbing screenshots isn't new, but getting them in your browser feels very natural, especially for those without Xcode.
+
+#### Debug
+
+Screenshots come with the Accessibility hierarchy attached.
+
+#### Share and Save Time
+
+Save the generated HTML and share it with your development teams, saving time in having to provide complicated reproduction instructions for picky to reproduce bugs.
 
 <p align="center">
   <a href="https://rawgit.com/dequelabs/Deque-University-for-iOS/master/screenshots/Attest_XML.png">
