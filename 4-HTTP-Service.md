@@ -5,7 +5,9 @@ Analyze your application at run time to avoid missing accessibility problems cau
 * JSON REST API for accessing results from test automation frameworks.
 
 <p align="center">
+<a href="https://rawgit.com/dequelabs/Deque-University-for-iOS/master/screenshots/attest_manual_arch_diagram.png">
   <img src="https://rawgit.com/dequelabs/Deque-University-for-iOS/master/screenshots/attest_manual_arch_diagram.png" width="500" alt="Side By side menu and Color Contrast example.">
+</a>
 </p>
 
 ### Attach the Service to your Application
