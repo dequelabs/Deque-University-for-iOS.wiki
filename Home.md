@@ -17,6 +17,16 @@ Notice the Color Contrast issue highlighted in the screenshot below.
 </a>
 </p>
 
+## Share and Collaborate with Advanced Accessibility Tools
+
+Save time and collaborate with Accessibility Debugging Tools. Get a screenshot along with the current hierarchy of elements delivered to Assistive Technologies. This can speed up remediation and help you understand why various Accessibility Issues are occurring. It also allows you to **share** this information with those on your team that have Accessibility expertise.
+
+<p align="center">
+  <a href="https://rawgit.com/dequelabs/Deque-University-for-iOS/master/screenshots/Attest_XML.png">
+    <img src="https://cdn.rawgit.com/dequelabs/Deque-University-for-iOS/master/screenshots/Attest_XML.png" width="800" alt="Screenshot of an emulator next to a browser with Chrome DevTools showing the views Accessibility Hierarchy.">
+  </a>
+</p>
+
 ## Deliver Continuously Using Our Automated API 
 
 Utilize our automated testing API to get accessibility results from your UI Tests. Then within your tests you can
@@ -28,15 +38,5 @@ Utilize our automated testing API to get accessibility results from your UI Test
 <p align="center">
   <a href="https://cdn.rawgit.com/dequelabs/Deque-University-for-iOS/5dd36d32/screenshots/Attest_automated.png">
     <img src="https://cdn.rawgit.com/dequelabs/Deque-University-for-iOS/5dd36d32/screenshots/Attest_automated.png" width="800" alt="Screenshot of an emulator next to XCode showing an Attest Accessibility Report.">
-  </a>
-</p>
-
-## Share and Collaborate with Advanced Accessibility Tools
-
-Save time and collaborate with Accessibility Debugging Tools. Get a screenshot along with the current hierarchy of elements delivered to Assistive Technologies. This can speed up remediation and help you understand why various Accessibility Issues are occurring. It also allows you to **share** this information with those on your team that have Accessibility expertise.
-
-<p align="center">
-  <a href="https://rawgit.com/dequelabs/Deque-University-for-iOS/master/screenshots/Attest_XML.png">
-    <img src="https://cdn.rawgit.com/dequelabs/Deque-University-for-iOS/master/screenshots/Attest_XML.png" width="800" alt="Screenshot of an emulator next to a browser with Chrome DevTools showing the views Accessibility Hierarchy.">
   </a>
 </p>
