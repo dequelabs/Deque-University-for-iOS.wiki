@@ -22,6 +22,6 @@
   * [Simple UI Test](https://github.com/dequelabs/Worldspace-for-iOS/blob/master/AttestiOSAppUITests/SimpleUITest.swift)
   * [Ignore Violations](https://github.com/dequelabs/Worldspace-for-iOS/blob/master/AttestiOSAppTests/IgnoreViolations.swift)
   * [Custom Rules](https://github.com/dequelabs/Worldspace-for-iOS/blob/master/AttestiOSAppTests/CustomRules.swift)
-* [3rd Party Frameworks](https://github.com/dequelabs/Deque-University-for-iOS/wiki/Integrating-with-3rd-Party-Automation-Frameworks)
+  * [3rd Party Frameworks](https://github.com/dequelabs/Deque-University-for-iOS/wiki/Integrating-with-3rd-Party-Automation-Frameworks)
 
 #### [Free Trial](https://github.com/dequelabs/Deque-University-for-iOS/wiki/Free-Trial)
