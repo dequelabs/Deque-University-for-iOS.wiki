@@ -1,6 +1,6 @@
 The same results you view in the web browser can be found by integrating the library into your automated test suite. 
 
-### Unit Testing
+## Unit Testing
 
 Unit testing with the Attest IOS Framework is easy! Not only does this allow you to automate your accessibility testing, it means that the library does not get built into your production code! 
 
@@ -10,7 +10,7 @@ Unit testing with the Attest IOS Framework is easy! Not only does this allow you
 
 [Custom Rules](https://github.com/dequelabs/Worldspace-for-iOS/blob/master/AttestiOSAppTests/CustomRules.swift)
 
-### UI Instrumented Testing
+## UI Instrumented Testing
 
 UI Instrumented Testing is fundamentally different from Unit Testing. Essentially, Instrumented Testing automates the process of a user visiting the views of an application and clicking analyze to fetch browser results.
 
