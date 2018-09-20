@@ -2,7 +2,7 @@ Analyze your application at run time to avoid missing accessibility problems cau
 
 * Accessibility Analysis of your current view.
 * Screenshots with XML Hierarchy for debugging.
-* JSON REST API for accessing results from test automation frameworks.
+* HTTP Service for accessing results in a browser.
 
 <p align="center">
 <a href="https://rawgit.com/dequelabs/Deque-University-for-iOS/master/screenshots/attest_manual_arch_diagram.png">
