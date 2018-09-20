@@ -2,7 +2,7 @@
 * Xcode 9.0+
 * A [free](https://accessibility.deque.com/ios-accessibility-testing-free-trial) or [enterprise](http://agora.dequecloud.com/artifactory/webapp/#/login) API Key
 * Firewall that does not block agora.dequecloud.com
-* Clone the [WorldSpace for iOS Project](https://github.com/dequelabs/Worldspace-for-iOS)
+* Clone the [Deque University for iOS](https://github.com/dequelabs/Deque-University-for-iOS) Demo Application
 
 ### Bash Profile Setup
 WorldSpace for iOS is a Swift framework. Most of the features are also designed to work in Objective-C. Link to it like you would any other framework. In order to build the demo application, you will need to add the following environment variables to your .bash_profile.
