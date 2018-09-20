@@ -2,7 +2,7 @@
   <img src="https://rawgit.com/dequelabs/Worldspace-for-iOS/master/AttestiOSApp/Media.xcassets/AppIcon.appiconset/AppIcon_114.png" width="100" alt="Attest Logo">
 </p>
 
-#### [Attest iOS](https://github.com/dequelabs/Deque-University-for-iOS/wiki)
+#### [Attest iOS Framework](https://github.com/dequelabs/Deque-University-for-iOS/wiki)
 * [What is Attest iOS](https://github.com/dequelabs/Deque-University-for-iOS/wiki/0.1-What-is-Attest)
 * [Getting Started](https://github.com/dequelabs/Deque-University-for-iOS/wiki/0.2-Getting-Started)
   * [Project Integration](https://github.com/dequelabs/Deque-University-for-iOS/wiki/1---Build-Into-Your-Project)
