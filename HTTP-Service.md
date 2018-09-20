@@ -11,7 +11,7 @@ We will provide a link to TRY ON YOUR DEVICE in each example. Assuming you have 
 * The Attest Service is Attached to your Application
 * Your application is Running
 
-## [/api/screenshot.html](https://raw.githubusercontent.com/dequelabs/Deque-University-for-iOS/master/screenshots/Attest_XML.png) - Explore the View Hierarchy Interactively
+## Explore the View Hierarchy Interactively - [/api/screenshot.html](https://raw.githubusercontent.com/dequelabs/Deque-University-for-iOS/master/screenshots/Attest_XML.png)
 
 Grabbing screenshots isn't new, but getting them in your browser feels very natural, especially for those without Xcode.
 
@@ -35,7 +35,7 @@ Save the generated HTML and share it with your development teams, saving time in
 
 [A sample screen capture from Deque University for iOS.](https://cdn.rawgit.com/dequelabs/Deque-University-for-iOS/708e1896/screenshots/screenshot.html)
 
-## [/api/audit_results](https://rawgit.com/dequelabs/Deque-University-for-iOS/master/docs/audit_example.json) - Accessibility Report as Flat JSON Structure
+## Accessibility Report as Flat JSON Structure - [/api/audit_results](https://rawgit.com/dequelabs/Deque-University-for-iOS/master/docs/audit_example.json)
 
 Attest can return results in many different formats after doing an accessibility analysis of the current screen. You can use this REST endpoint to retrieve the results in a flat JSON structure.
 
@@ -56,13 +56,13 @@ Attest can return results in many different formats after doing an accessibility
 
 Additionally, any information that the Rule used about the View will be displayed here, as custom attributes. 
 
-## [/api/axe_results](https://rawgit.com/dequelabs/Deque-University-for-iOS/master/docs/axe_results.json) -Accessibility Report as Axe Structure
+## Accessibility Report as Axe Structure - [/api/axe_results](https://rawgit.com/dequelabs/Deque-University-for-iOS/master/docs/axe_results.json)
 
 This REST Endpoint will run Attest on the current screen of your app and return results in the aXe Result format. More information about the aXe Result format can be found [here](https://github.com/dequelabs/axe-core/blob/develop/doc/API.md#section-2-api-reference).
 
 [TRY ON YOUR DEVICE](http://localhost:48485/api/axe_results)
 
-## [/api/debug](https://rawgit.com/dequelabs/Deque-University-for-iOS/master/docs/debug.json) - Information about On-Screen View Hierarchy
+## Information about On-Screen View Hierarchy - [/api/debug](https://rawgit.com/dequelabs/Deque-University-for-iOS/master/docs/debug.json)
 
 Attest runs its Rule engine only on the top-most View Controller currently on-screen to avoid false positives with some of our Rules. You can use this REST endpoint to understand which View Controller is being analyzed, and what Views are scanned by Attest.
 
