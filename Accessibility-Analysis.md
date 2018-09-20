@@ -2,7 +2,7 @@ The Attest Service allows you to do automated analysis of the current state of y
 
 * A list of Violations and Potential Review Items
 * Details of the Views associated with each violation.
-* Remediation advice for each violations.
+* Remediation advice for each violation.
 
 <p align="center">
 <a href="https://cdn.rawgit.com/dequelabs/Deque-University-for-iOS/5dd36d32/screenshots/Attest_demo.png">
