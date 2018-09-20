@@ -17,7 +17,7 @@
   * [Accessibility Analysis](https://github.com/dequelabs/Deque-University-for-iOS/wiki/HTTP-Service)
   * [Interactive Screenshots](http://google.com)
   * [Structured Results](https://github.com/dequelabs/Deque-University-for-iOS/wiki/Structured-JSON-Results)
-* [Accessibility Testing API](https://github.com/dequelabs/Deque-University-for-iOS/wiki/Accessibility-Testing-API)
+* [Automated Testing API](https://github.com/dequelabs/Deque-University-for-iOS/wiki/Accessibility-Testing-API)
 * [Debugging and Sharing](https://github.com/dequelabs/Deque-University-for-iOS/wiki/Debugging-and-Sharing)
 * [3rd Party Frameworks](https://github.com/dequelabs/Deque-University-for-iOS/wiki/Integrating-with-3rd-Party-Automation-Frameworks)
 
