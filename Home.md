@@ -31,7 +31,7 @@ Utilize our automated testing API to get accessibility results from your UI Test
   </a>
 </p>
 
-## Share and Collaborate with Advanced Accessibility Debugging Tools
+## Share and Collaborate with Advanced Accessibility Tools
 
 Save time and collaborate with Accessibility Debugging Tools. Get a screenshot along with the current hierarchy of elements delivered to Assistive Technologies. This can speed up remediation and help you understand why various Accessibility Issues are occurring. It also allows you to **share** this information with those on your team that have Accessibility expertise.
 
