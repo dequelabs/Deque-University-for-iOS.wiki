@@ -17,7 +17,7 @@ By utilizing our service you get access to powerful Accessibility Debugging tool
 * Open your browsers DevTools.
 * Ensure the Attest Service is attached to your application.
 * Ensure your browser has access to your Mobile Device/Emulator.
-* Visit the Screen you want and keep your device active.
+* In your Application visit the view you want and keep your device active.
 
 ### Then
 
