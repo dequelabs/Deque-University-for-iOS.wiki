@@ -8,7 +8,7 @@ We will provide a link to TRY ON YOUR DEVICE in each example. Assuming you have 
 
 ### Ensure That
 * Your Emulator is On
-* The Attest Service is Attached (See Docs)
+* The Attest Service is Attached to your Application
 * Your application is Running
 
 ## [/api/screenshot.html](https://raw.githubusercontent.com/dequelabs/Deque-University-for-iOS/master/screenshots/Attest_XML.png) - Explore the View Hierarchy Interactively
