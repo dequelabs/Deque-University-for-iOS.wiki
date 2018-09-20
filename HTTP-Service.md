@@ -12,9 +12,6 @@ We will provide a link to TRY ON YOUR DEVICE in each example. Assuming you have 
 * Your application is Running
 
 ## [/api/screenshot.html](https://raw.githubusercontent.com/dequelabs/Deque-University-for-iOS/master/screenshots/Attest_XML.png) - Explore the View Hierarchy Interactively
-This REST endpoint gives you access to powerful Accessibility debugging tools in one HTML file.
-
-### Get Screenshots of your Application At Runtime
 
 Grabbing screenshots isn't new, but getting them in your browser feels very natural, especially for those without Xcode.
 
