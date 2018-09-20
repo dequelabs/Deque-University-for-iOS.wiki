@@ -24,8 +24,6 @@ By utilizing our service you get access to powerful Accessibility Debugging tool
 * Visit [this link](http://localhost:48485/api/screenshot.html) in your browser.
 
 **OR**
-* Try it out right here by clicking the link below!
-
-[A sample screen capture from Deque University for iOS.](https://cdn.rawgit.com/dequelabs/Deque-University-for-iOS/708e1896/screenshots/screenshot.html)
+* Try it out on [a sample screen capture from Deque University for iOS.](https://cdn.rawgit.com/dequelabs/Deque-University-for-iOS/708e1896/screenshots/screenshot.html)
 
 
