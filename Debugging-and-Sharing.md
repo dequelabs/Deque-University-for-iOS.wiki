@@ -2,6 +2,7 @@ By utilizing our service you get access to powerful Accessibility Debugging tool
 
 * Empower your developers with the information they need to debug UI Code.
 * Save interactive Screenshots of your Application during Test Runes.
+* Understand the root causes of Accessibility and UI Layout issues.
 
 ### Debug and Collaborate
 
