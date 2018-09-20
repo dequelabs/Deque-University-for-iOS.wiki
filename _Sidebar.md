@@ -15,7 +15,7 @@
 #### Features
 * [Manual Testing Service](https://github.com/dequelabs/Deque-University-for-iOS/wiki/Guided-Manual-Testing)
   * [Accessibility Analysis](https://github.com/dequelabs/Deque-University-for-iOS/wiki/HTTP-Service)
-  * [Interactive Screenshots](http://google.com)
+  * [Interactive Screenshots](https://github.com/dequelabs/Deque-University-for-iOS/wiki/Interactive-Screenshots-with-Accessibility-Hierarchy)
   * [Structured Results](https://github.com/dequelabs/Deque-University-for-iOS/wiki/Structured-JSON-Results)
 * [Automated Testing API](https://github.com/dequelabs/Deque-University-for-iOS/wiki/Accessibility-Testing-API)
 * [Debugging and Sharing](https://github.com/dequelabs/Deque-University-for-iOS/wiki/Debugging-and-Sharing)
