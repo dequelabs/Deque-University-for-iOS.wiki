@@ -1,7 +1,7 @@
 By utilizing our service you get access to powerful Accessibility Debugging tools. Grabbing screenshots isn't new, but getting them in your browser feels very natural, especially for those without Xcode. This powerful feature allows you to:
 
 * Empower your developers with the information they need to debug UI Code.
-* Save interactive Screenshots of your Application during Test Runes.
+* Save interactive Screenshots of your Application during Test Runs.
 * Understand the root causes of Accessibility and UI Layout issues.
 
 <p align="center">
