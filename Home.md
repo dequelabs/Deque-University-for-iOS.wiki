@@ -12,7 +12,7 @@ Attach a simple service to your application and view accessibility analysis resu
 Notice the Color Contrast issue highlighted in the screenshot below.
 
 <p align="center">
-<a href="https://cdn.rawgit.com/dequelabs/Deque-University-for-iOS/5dd36d32/screenshots/Attest_demo.png"
+<a href="https://cdn.rawgit.com/dequelabs/Deque-University-for-iOS/5dd36d32/screenshots/Attest_demo.png">
   <img src="https://cdn.rawgit.com/dequelabs/Deque-University-for-iOS/5dd36d32/screenshots/Attest_demo.png" width="800" alt="Screenshot of an emulator next to Attest Results display in browser.">
 </a>
 </p>
