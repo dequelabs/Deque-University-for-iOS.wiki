@@ -1,8 +1,7 @@
 By utilizing our service you get access to powerful Accessibility Debugging tools. Grabbing screenshots isn't new, but getting them in your browser feels very natural, especially for those without Xcode. This powerful feature allows you to:
 
-* Save interactive Screenshots of your Application during Test Runes.
 * Empower your developers with the information they need to debug UI Code.
-* Utilize your browsers **Save** feature to export interactive screenshots and share them with your team.
+* Save interactive Screenshots of your Application during Test Runes.
 
 ### Debug and Collaborate
 
