@@ -22,6 +22,7 @@ By utilizing our service you get access to powerful Accessibility Debugging tool
 ### Then
 
 * Visit [this link](http://localhost:48485/api/screenshot.html) in your browser.
+* Use your browsers **Save Html** feature to share this info with your team.
 
 **OR**
 * Try it out on [a sample screen capture from Deque University for iOS.](https://cdn.rawgit.com/dequelabs/Deque-University-for-iOS/708e1896/screenshots/screenshot.html)
