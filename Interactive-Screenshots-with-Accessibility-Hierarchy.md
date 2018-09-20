@@ -25,5 +25,3 @@ By utilizing our service you get access to powerful Accessibility Debugging tool
 
 **OR**
 * Try it out on [a sample screen capture from Deque University for iOS.](https://cdn.rawgit.com/dequelabs/Deque-University-for-iOS/708e1896/screenshots/screenshot.html)
-
-
