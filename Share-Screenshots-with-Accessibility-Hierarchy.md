@@ -6,7 +6,9 @@ By utilizing our service you get access to powerful Accessibility Debugging tool
 - Saving screenshots is as easy as exporting and saving the html file!
 
 <p align="center">
-  <img src="https://rawgit.com/dequelabs/Deque-University-for-iOS/master/screenshots/Attest_XML.png" width="1000" alt="Mobile App Screenshot next to the iOS Accessibility View Hierarchy.">
+  <a href="https://rawgit.com/dequelabs/Deque-University-for-iOS/master/screenshots/Attest_XML.png">
+    <img src="https://rawgit.com/dequelabs/Deque-University-for-iOS/master/screenshots/Attest_XML.png" width="1000" alt="Mobile App Screenshot next to the iOS Accessibility View Hierarchy.">
+  </a>
 </p>
 
 ### TRY IT OUT
