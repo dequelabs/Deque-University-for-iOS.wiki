@@ -12,7 +12,7 @@
 * [Alternatives to Attest](https://github.com/dequelabs/Deque-University-for-iOS/wiki/Stacking-up-Attest)
 #### Features
 * [Runtime Analysis](https://github.com/dequelabs/Deque-University-for-iOS/wiki/4-HTTP-Service)
-  * [HTTP Endpoints](https://github.com/dequelabs/Deque-University-for-iOS/wiki/4.1-HTTP-Endpoints)
+  * [HTTP Service](https://github.com/dequelabs/Deque-University-for-iOS/wiki/4.1-HTTP-Endpoints)
   * [QA Integration](https://github.com/dequelabs/Deque-University-for-iOS/wiki/4.2-External-Tools)
 * [Accessibility Testing API](https://github.com/dequelabs/Deque-University-for-iOS/wiki/3-Automated-API)
 * [Debugging and Sharing](https://github.com/dequelabs/Deque-University-for-iOS/wiki/Share-Screenshots-with-Accessibility-Hierarchy)
