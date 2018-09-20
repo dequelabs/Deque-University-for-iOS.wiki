@@ -4,9 +4,9 @@ This Wiki is THE OFFICIAL source of documentation for Deque's Attest for iOS Acc
 
 The free version provides full access to our Color Contrast analysis rule and the total number of violations found. However, details for the rest of the rules is hidden. [Contact a Deque representative](https://www.deque.com/company/contact/) if you are interested in licensing the full version of the product.
 
-### [New Feature - Share Screenshots with XML!](https://github.com/dequelabs/Deque-University-for-iOS/wiki/Share-Screenshots-with-Accessibility-Hierarchy)
+**[New Feature - Share Screenshots with XML!](https://github.com/dequelabs/Deque-University-for-iOS/wiki/Share-Screenshots-with-Accessibility-Hierarchy)**
 
-### View Results in Browser
+## View Results in Browser
 
 Attach a simple service to your application and view accessibility analysis results in Browser. 
 Notice the Color Contrast issue highlighted in the screenshot below.
@@ -17,7 +17,7 @@ Notice the Color Contrast issue highlighted in the screenshot below.
 </a>
 </p>
 
-### Deliver Continuously Using Our Automated API 
+## Deliver Continuously Using Our Automated API 
 
 Utilize our automated testing API to get accessibility results from your UI Tests. Then within your tests you can
 
@@ -31,7 +31,7 @@ Utilize our automated testing API to get accessibility results from your UI Test
   </a>
 </p>
 
-### Share and Collaborate with Advanced Accessibility Debugging Tools
+## Share and Collaborate with Advanced Accessibility Debugging Tools
 
 Save time and collaborate with Accessibility Debugging Tools. Get a screenshot along with the current hierarchy of elements delivered to Assistive Technologies. This can speed up remediation and help you understand why various Accessibility Issues are occurring. It also allows you to **share** this information with those on your team that have Accessibility expertise.
 
