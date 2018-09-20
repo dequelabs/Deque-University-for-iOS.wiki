@@ -14,7 +14,7 @@
 * [Alternatives to Attest](https://github.com/dequelabs/Deque-University-for-iOS/wiki/Alternatives-to-Attest)
 #### Features
 * [Guided Manual Testing](https://github.com/dequelabs/Deque-University-for-iOS/wiki/Guided-Manual-Testing)
-  * [HTTP Service](https://github.com/dequelabs/Deque-University-for-iOS/wiki/4.1-HTTP-Endpoints)
+  * [HTTP Service](https://github.com/dequelabs/Deque-University-for-iOS/wiki/HTTP-Service)
   * [QA Integration](https://github.com/dequelabs/Deque-University-for-iOS/wiki/QA-Integration)
 * [Accessibility Testing API](https://github.com/dequelabs/Deque-University-for-iOS/wiki/Accessibility-Testing-API)
 * [Debugging and Sharing](https://github.com/dequelabs/Deque-University-for-iOS/wiki/Debugging-and-Sharing)
