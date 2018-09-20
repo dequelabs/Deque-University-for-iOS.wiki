@@ -1,4 +1,4 @@
-The same results you view in the web browser can be found by integrating the library into your automated test suite. Our automated API features a simple grammar, that will feel natural, and allow you to:
+The same results you view in the web browser can be found by integrating the library into your automated test suite. Our automated API features a simple grammar that will feel natural, and allow you to:
 
 * Control when tests are run on which Views.
 * Filter out violations you don't have time to fix yet.
