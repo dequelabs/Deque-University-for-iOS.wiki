@@ -4,6 +4,10 @@ Analyze your application at run time to avoid missing accessibility problems cau
 * Screenshots with XML Hierarchy for debugging.
 * JSON REST API for accessing results from test automation frameworks.
 
+<p align="center">
+  <img src="https://rawgit.com/dequelabs/Deque-University-for-iOS/master/screenshots/attest_manual_arch_diagram.png" width="500" alt="Side By side menu and Color Contrast example.">
+</p>
+
 ### Attach the Service to your Application
 
 In order to use the HTTP Service, you first have to [attach the WorldSpace Attest HTTP Server to your application](https://github.com/dequelabs/Deque-University-for-iOS/blob/b7fb50dcad933e2a45a7a5b99ea0f7f1474bb8b8/DequeUniversityForIOS/AppDelegate.swift#L21).
