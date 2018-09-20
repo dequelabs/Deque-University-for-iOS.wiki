@@ -19,5 +19,6 @@
   * [Structured Results](https://github.com/dequelabs/Deque-University-for-iOS/wiki/QA-Integration)
 * [Accessibility Testing API](https://github.com/dequelabs/Deque-University-for-iOS/wiki/Accessibility-Testing-API)
 * [Debugging and Sharing](https://github.com/dequelabs/Deque-University-for-iOS/wiki/Debugging-and-Sharing)
+* [3rd Party Framework Integration](https://github.com/dequelabs/Deque-University-for-iOS/wiki/QA-Integration)
 
 #### [Free Trial](https://github.com/dequelabs/Deque-University-for-iOS/wiki/Free-Trial)
