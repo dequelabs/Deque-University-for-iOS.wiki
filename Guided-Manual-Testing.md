@@ -23,8 +23,3 @@ Ensure you can connect to the TCP Port on your device. In a default configuratio
 ### Apple iOS Simulator vs Device
 
 Connecting to a simulator requires no extra effort. A local host connection to services on your simulator is automatically created. **For Devices** you will need to utilize a utility like iProxy, to forward ports from your device to your browser.
-
-### Trial Version
-Many REST Endpoints are only available in the full version of the Attest Framework. Endpoints that only work in the full version are marked as such. To learn more about upgrading to the full version, please visit [Deque's website](https://www.deque.com), or if you're already an Enterprise Customer, speak with an Engagement Manger about getting full access.
-
-
