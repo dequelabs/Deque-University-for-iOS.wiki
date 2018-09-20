@@ -19,4 +19,4 @@ The Attest Service allows you to do automated analysis of the current state of y
 
 ### Then
 
-* Visit http://localhost:48485/report/analyze.html in your browser.
+* Visit `http://localhost:48485/report/analyze.html` in your browser.
