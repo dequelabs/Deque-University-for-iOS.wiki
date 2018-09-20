@@ -13,6 +13,7 @@
 * [Accessibility Rules](https://github.com/dequelabs/Deque-University-for-iOS/wiki/Accessibility-Rules)
 * [Alternatives to Attest](https://github.com/dequelabs/Deque-University-for-iOS/wiki/Alternatives-to-Attest)
 #### Features
+* [Accessibility Analysis in Browser](http://google.com)
 * [Accessibility Testing Tools](https://github.com/dequelabs/Deque-University-for-iOS/wiki/Guided-Manual-Testing)
   * [HTTP Service](https://github.com/dequelabs/Deque-University-for-iOS/wiki/HTTP-Service)
   * [QA Integration](https://github.com/dequelabs/Deque-University-for-iOS/wiki/QA-Integration)
