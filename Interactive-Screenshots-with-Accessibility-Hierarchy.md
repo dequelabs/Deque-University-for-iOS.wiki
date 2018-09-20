@@ -10,7 +10,6 @@ By utilizing our service you get access to powerful Accessibility Debugging tool
   </a>
 </p>
 
-## Fetching Screenshots
 ### First
 
 * Enable your browsers ability to emulate a mobile device screen size.
