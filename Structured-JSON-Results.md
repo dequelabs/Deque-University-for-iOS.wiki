@@ -1,3 +1,14 @@
+Our HTTP Service allows you to access Structured JSON Results of analysis. This allows you to
+
+* Easily build your own HTML Reports
+* Integrate Accessibility Testing into 3rd Party Automation Frameworks
+* Consume Structured JSON Results in any other creative way you think of!
+
+### In Order to Access these Endpoints Ensure
+* The service is connected to your application.
+* You have the correct URL and Port Number
+* Your application is active and the screen you want to analyze is showing.
+
 ## Accessibility Report as Axe Structure - [/api/axe_results](https://rawgit.com/dequelabs/Deque-University-for-iOS/master/docs/axe_results.json)
 
 This REST Endpoint will run Attest on the current screen of your app and return results in the aXe Result format. More information about the aXe Result format can be found [here](https://github.com/dequelabs/axe-core/blob/develop/doc/API.md#section-2-api-reference).
