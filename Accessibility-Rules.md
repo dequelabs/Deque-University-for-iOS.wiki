@@ -8,17 +8,17 @@ Below is an outline and short description of each of our rules and what it is ea
 
 | Rule Name            | Accessibility Tool          | Success Criteria   | App Version |
 |----------------------|-----------------------------|--------------------|-------------|
-| Active Control Name  | VoiceOver                   | WCAG 4.1.2         | 1.3         |
-| Colliding Controls   | System                      | Platform Guideline | 1.3         |
-| Colliding Views      | System                      | Best Practice      | 1.3         |
-| Color Contrast       | System                      | WCAG 4.1.2         | 1.0         |
-| Conflicting Traits   | System                      | Platform Guideline | 1.0         |
-| Dynamic Type         | System                      | WCAG 1.4.4         | 1.1         |
-| Focusable Text       | VoiceOver                   | WCAG 4.1.2         | 1.3         |
-| ImageView Name       | VoiceOver                   | WCAG 1.1.1         | 1.3         |
-| In Highlight         | VoiceOver                   | Best Practice      | 1.0         |
-| Nested A11y Elements | VoiceOver, Keyboard, System | WCAG 2.1.1         | 1.0         |
-| Touch Target Size    | System                      | Platform Guideline | 1.0         |
+| [Active Control Name](https://github.com/dequelabs/Deque-University-for-iOS/wiki/Accessibility-Rules#active-control-name---critical---wcag-412)  | VoiceOver                   | WCAG 4.1.2         | 1.3         |
+| [Colliding Controls](https://github.com/dequelabs/Deque-University-for-iOS/wiki/Accessibility-Rules#colliding-controls---critical---platform-guideline)   | System                      | Platform Guideline | 1.3         |
+| [Colliding Views](https://github.com/dequelabs/Deque-University-for-iOS/wiki/Accessibility-Rules#colliding-views---minor---best-practice)      | System                      | Best Practice      | 1.3         |
+| [Color Contrast](https://github.com/dequelabs/Deque-University-for-iOS/wiki/Accessibility-Rules#color-contrast---critical---wcag-143)       | System                      | WCAG 4.1.2         | 1.0         |
+| [Conflicting Traits](https://github.com/dequelabs/Deque-University-for-iOS/wiki/Accessibility-Rules#conflicting-traits---critical---platform-guideline)   | System                      | Platform Guideline | 1.0         |
+| [Dynamic Type](https://github.com/dequelabs/Deque-University-for-iOS/wiki/Accessibility-Rules#dynamic-type---critical---wcag-144)         | System                      | WCAG 1.4.4         | 1.1         |
+| [Focusable Text](https://github.com/dequelabs/Deque-University-for-iOS/wiki/Accessibility-Rules#focusable-text---critical---wcag-412)       | VoiceOver                   | WCAG 4.1.2         | 1.3         |
+| [ImageView Name](https://github.com/dequelabs/Deque-University-for-iOS/wiki/Accessibility-Rules#imageview-name---critical---wcag-412)       | VoiceOver                   | WCAG 1.1.1         | 1.3         |
+| [In Highlight](https://github.com/dequelabs/Deque-University-for-iOS/wiki/Accessibility-Rules#in-highlight---critical---best-practice)        | VoiceOver                   | Best Practice      | 1.0         |
+| [Nested A11y Elements](https://github.com/dequelabs/Deque-University-for-iOS/wiki/Accessibility-Rules#nested-a11y-elements---critical---wcag-211) | VoiceOver, Keyboard, System | WCAG 2.1.1         | 1.0         |
+| [Touch Target Size](https://github.com/dequelabs/Deque-University-for-iOS/wiki/Accessibility-Rules#touch-target-size---serious---platform-guideline)    | System                      | Platform Guideline | 1.0         |
 
 ## Active Control Name - Critical - [WCAG 4.1.2](https://www.w3.org/TR/WCAG21/#name-role-value)
 Ensures that Active Controls have an Accessible Name.
