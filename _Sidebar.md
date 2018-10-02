@@ -6,6 +6,7 @@
 
 #### [Attest iOS Framework](https://github.com/dequelabs/Deque-University-for-iOS/wiki)
 * [What is Attest iOS](https://github.com/dequelabs/Deque-University-for-iOS/wiki/What-is-Attest-iOS)
+* [Need Accessibility Help](https://github.com/dequelabs/Deque-University-for-iOS/issues)
 * [Getting Started](https://github.com/dequelabs/Deque-University-for-iOS/wiki/Getting-Started)
   * [Project Integration](https://github.com/dequelabs/Deque-University-for-iOS/wiki/Project-Integration)
   * [Upgrade to Full Version](https://github.com/dequelabs/Deque-University-for-iOS/wiki/Upgrade-to-Full-Version)
