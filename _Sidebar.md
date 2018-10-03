@@ -19,7 +19,7 @@
   * [Interactive Screenshots](https://github.com/dequelabs/Deque-University-for-iOS/wiki/Interactive-Screenshots-with-Accessibility-Hierarchy)
   * [Results as JSON](https://github.com/dequelabs/Deque-University-for-iOS/wiki/Structured-JSON-Results)
 * [Accessibility Testing API](https://github.com/dequelabs/Deque-University-for-iOS/wiki/Accessibility-Testing-API)
-  * [Simple Unit Test](https://github.com/dequelabs/Deque-University-for-iOS/blob/master/AttestiOSAppTests/SimpleTest.swift)
+  * [Simple Unit Test](https://github.com/dequelabs/Deque-University-for-iOS/blob/master/DequeUniversityForIOSTests/SimpleTest.swift)
   * [Simple UI Test](https://github.com/dequelabs/Deque-University-for-iOS/blob/master/DequeUniversityForIOSUITests/SimpleUITest.swift)
   * [Ignore Violations](https://github.com/dequelabs/Deque-University-for-iOS/blob/master/DequeUniversityForIOSTests/IgnoreViolations.swift)
   * [Custom Rules](https://github.com/dequelabs/Deque-University-for-iOS/blob/master/DequeUniversityForIOSTests/CustomRules.swift)
