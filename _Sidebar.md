@@ -1,3 +1,5 @@
+[Need Accessibility Help](https://github.com/dequelabs/Deque-University-for-iOS/issues?utf8=%E2%9C%93&q=is%3Aissue)
+
 <p align="center">
 <a href="https://rawgit.com/dequelabs/Worldspace-for-iOS/master/AttestiOSApp/Media.xcassets/AppIcon.appiconset/AppIcon_114.png">
   <img src="https://rawgit.com/dequelabs/Worldspace-for-iOS/master/AttestiOSApp/Media.xcassets/AppIcon.appiconset/AppIcon_114.png" width="100" alt="Attest Logo">
@@ -6,7 +8,6 @@
 
 #### [Attest iOS Framework](https://github.com/dequelabs/Deque-University-for-iOS/wiki)
 * [What is Attest iOS](https://github.com/dequelabs/Deque-University-for-iOS/wiki/What-is-Attest-iOS)
-* [Need Accessibility Help](https://github.com/dequelabs/Deque-University-for-iOS/issues?utf8=%E2%9C%93&q=is%3Aissue)
 * [Getting Started](https://github.com/dequelabs/Deque-University-for-iOS/wiki/Getting-Started)
   * [Project Integration](https://github.com/dequelabs/Deque-University-for-iOS/wiki/Project-Integration)
   * [Upgrade to Full Version](https://github.com/dequelabs/Deque-University-for-iOS/wiki/Upgrade-to-Full-Version)
