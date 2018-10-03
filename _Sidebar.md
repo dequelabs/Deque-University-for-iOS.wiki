@@ -1,5 +1,5 @@
-#### Deque University
 <p align="center">
+  <strong>Deque University</strong>
   <img src="https://cdn.rawgit.com/dequelabs/Deque-University-for-iOS/445215d7179f10f3a92cb9dd45919ee88aa6c23a/DequeU/Supporting%20Files/Images.xcassets/AppIcon.appiconset/DequeU_app_icon_152px.png" width="100" alt="Attest Logo">
 </p>
 
