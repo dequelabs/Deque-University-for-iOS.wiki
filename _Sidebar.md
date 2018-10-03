@@ -1,4 +1,4 @@
-[Need Accessibility Help](https://github.com/dequelabs/Deque-University-for-iOS/issues?utf8=%E2%9C%93&q=is%3Aissue)
+[**Need Accessibility Help**](https://github.com/dequelabs/Deque-University-for-iOS/issues?utf8=%E2%9C%93&q=is%3Aissue)
 
 <p align="center">
 <a href="https://rawgit.com/dequelabs/Worldspace-for-iOS/master/AttestiOSApp/Media.xcassets/AppIcon.appiconset/AppIcon_114.png">
