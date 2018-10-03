@@ -21,7 +21,7 @@
 * [Accessibility Testing API](https://github.com/dequelabs/Deque-University-for-iOS/wiki/Accessibility-Testing-API)
   * [Simple Unit Test](https://github.com/dequelabs/Worldspace-for-iOS/blob/master/AttestiOSAppTests/SimpleTest.swift)
   * [Simple UI Test](https://github.com/dequelabs/Worldspace-for-iOS/blob/master/AttestiOSAppUITests/SimpleUITest.swift)
-  * [Ignore Violations](https://github.com/dequelabs/Worldspace-for-iOS/blob/master/AttestiOSAppTests/IgnoreViolations.swift)
+  * [Ignore Violations](https://github.com/dequelabs/Deque-University-for-iOS/blob/master/DequeUniversityForIOSTests/IgnoreViolations.swift)
   * [Custom Rules](https://github.com/dequelabs/Deque-University-for-iOS/blob/master/DequeUniversityForIOSTests/CustomRules.swift)
   * [3rd Party Frameworks](https://github.com/dequelabs/Deque-University-for-iOS/wiki/Integrating-with-3rd-Party-Automation-Frameworks)
 
