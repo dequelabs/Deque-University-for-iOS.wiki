@@ -18,7 +18,6 @@
 * [Alternatives to Attest](https://github.com/dequelabs/Deque-University-for-iOS/wiki/Alternatives-to-Attest)
 
 **Features**
-
 * [Manual Testing Service](https://github.com/dequelabs/Deque-University-for-iOS/wiki/Guided-Manual-Testing)
   * [Accessibility Analysis](https://github.com/dequelabs/Deque-University-for-iOS/wiki/Accessibility-Analysis)
   * [Interactive Screenshots](https://github.com/dequelabs/Deque-University-for-iOS/wiki/Interactive-Screenshots-with-Accessibility-Hierarchy)
