@@ -24,7 +24,7 @@
   * [CocoaPods Support](https://github.com/dequelabs/Deque-University-for-iOS/wiki/CocoaPods-Support)
 * [Accessibility Rules](https://github.com/dequelabs/Deque-University-for-iOS/wiki/Accessibility-Rules)
 * [Alternatives to Attest](https://github.com/dequelabs/Deque-University-for-iOS/wiki/Alternatives-to-Attest)
-* [Release](https://github.com/dequelabs/Deque-University-for-iOS/wiki/Releases)
+* [Releases](https://github.com/dequelabs/Deque-University-for-iOS/wiki/Releases)
 
 **Features**
 * [Guided Manual Testing](https://github.com/dequelabs/Deque-University-for-iOS/wiki/Guided-Manual-Testing)
