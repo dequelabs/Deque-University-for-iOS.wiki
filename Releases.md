@@ -1,4 +1,4 @@
-| Release | XCode Versions Supported | Focus            |
+| Release | XCode Versions           | Focus            |
 |---------|--------------------------|------------------|
 | 1.3.1   | 9.0 - 10.0               | Xcode 10 Support |
 | 1.3     | 9.0 - 9.4.1              |
