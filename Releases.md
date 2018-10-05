@@ -19,7 +19,7 @@ The focus of this release was to add support for Xcode 10.0. Upgrading to this r
 
 ## 1.3
 
-The focus of this release was to better align our Rules with Attest HTML, WCAG 2.1, and Apple iOS Guidelines. In addition, we added new features that make debugging and sharing accessibility issues with your team easier. Upgrading to this release is important if you use Xcode 9.4 or if you would like to use any of these new features.
+The focus of this release was to better align our Rules with Deque's Philosophy, WCAG 2.1, and Apple iOS Guidelines. In addition, we added new features that make debugging and sharing accessibility issues with your team easier. Upgrading to this release is important if you use Xcode 9.4 or if you would like to use any of these new features.
 
 ### Fixes
 - Significantly improved performance
@@ -33,7 +33,7 @@ The focus of this release was to better align our Rules with Attest HTML, WCAG 2
     - A11y Hint
     - Overlap
     - Speakable Text
-- Tweaked all Rules to align better with Attest HTML, WCAG 2.1, and Apple iOS Guidelines
+- Tweaked all Rules
 - Added Xcode 9.4 support
 
 ### New Features
