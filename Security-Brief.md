@@ -1,4 +1,4 @@
-Attest iOS is an iOS Framework. It is designed to be built into the **debug build** of iOS Applications and provide debugging information. The information provided is only accessible via USB connection or direct local TCP access.
+Attest iOS is an iOS Framework. It is designed to be built into the **debug build** of iOS Applications and provide debugging information. The information provided is only accessible via **USB connection** or direct **local TCP** access.
 
 ### Local to Development Environment
 
