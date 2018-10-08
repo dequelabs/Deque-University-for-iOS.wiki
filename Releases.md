@@ -1,4 +1,4 @@
-Below is a matrix of **supported Attest versions**. Any prior version is still available on the Build Server, and you are welcome to use it, but anything beyond simple questions will be very low priority and documentation may no longer apply.
+Below is a matrix of **supported Attest versions**. Any prior version is still available on the Build Server, and you are welcome to use it, but documentation may no longer apply and responses to issues will frequently be: upgrade.
 
 | Release | XCode Versions           | Focus            |
 |---------|--------------------------|------------------|
