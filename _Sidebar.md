@@ -7,7 +7,7 @@
   </a>
 </p>
 
-* [Need Accessibility Help](https://github.com/dequelabs/Deque-University-for-iOS/issues?utf8=%E2%9C%93&q=is%3Aissue)
+* [Need Accessibility Help](https://github.com/dequelabs/Deque-University-for-iOS/issues?utf8=%E2%9C%93&q=is%3Aissue+-label%3AAttest)
 
 <p align="center">
   <a href="https://github.com/dequelabs/Deque-University-for-iOS/wiki">
