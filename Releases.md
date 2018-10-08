@@ -1,3 +1,5 @@
+Below is a matrix of **supported Attest versions**. Any prior version is still available on the Build Server, and you are welcome to use it, but anything beyond simple questions will be very low priority and documentation may no longer apply.
+
 | Release | XCode Versions           | Focus            |
 |---------|--------------------------|------------------|
 | [1.3.1](https://github.com/dequelabs/Deque-University-for-iOS/wiki/Releases#131)   | 9.0 - 10.0               | Xcode 10 Support |
@@ -5,9 +7,6 @@
 | [1.2.3](https://github.com/dequelabs/Deque-University-for-iOS/wiki/Releases#123)   | 9.0 - 9.3.1                | Performance      |
 | [1.2.2](https://github.com/dequelabs/Deque-University-for-iOS/wiki/Releases#122)   | 9.0 - 9.3.1                | Xcode 9.3 Support and Audit Feature |
 | [1.2.1](https://github.com/dequelabs/Deque-University-for-iOS/wiki/Releases#121)   | 9.0 - 9.2                | Easily switch to Full Version of Attest Framework |
-| 1.2.0   | No longer supported      |
-| 1.1.1   | No longer supported      |
-| 1.1.0   | No longer supported      |
 
 ## 1.3.1
 
