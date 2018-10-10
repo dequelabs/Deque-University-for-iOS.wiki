@@ -9,7 +9,7 @@ WorldSpace for iOS is a Swift framework. Most of the features are also designed 
 
 ```bash
 export DEQUE_ANON_APIKEY=YOUR_API_KEY
-export DEQUE_ATTEST_IOS_VERSION=1.3
+export DEQUE_ATTEST_IOS_VERSION=1.3.1
 ```
 We have taken care of the rest of the linking for you. How we set up our project can serve as a reference for your own projects, or you may elect to utilize your own internal dependency management system.
 
