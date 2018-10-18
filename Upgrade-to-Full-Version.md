@@ -12,11 +12,9 @@ If you are currently using or would like to use our [Curl Script](https://github
 export DEQUE_ANON_APIKEY=YOUR_ARTIFACTORY_API_KEY
 ```
 
-3. Change the curl path to fetch from Attest-iOS instead of AttestIOSFree
+3. Clean your current project, remove the old Attest IOS framework, and build. 
 
-4. Clean your current project, remove the old Attest IOS framework, and build. 
-
-5. Ensure it has fetched the new version.
+4. Ensure it has fetched the new version.
 
 ### Manually Download Artifact
 
@@ -26,9 +24,9 @@ If you would like to drag the Attest Framework into your work environment, follo
 
 2. From here, you should be able to access [this link](https://agora.dequecloud.com/artifactory/webapp/#/artifacts/browse/tree/General/Attest-iOS/framework).
 
-3. Select the XCode Version that you use. If your XCode version is not listed, please add a Github Issue on this repository, and we will do our best to support this version.
+3. Select the Xcode Version that you use. If your Xcode version is not listed, please add a GitHub Issue on this repository, and we will do our best to support this version.
 
-4. Select the latest release of the Attest Framework. The list of releases can be found [here](https://github.com/dequelabs/Worldspace-for-iOS/releases).
+4. Select the latest release of the Attest Framework. The list of releases can be found on the "Releases" page in this Wiki.
 
     NOTE: the framework version labeled "master" is in development. We do not recommend using it and cannot guarantee complete functionality.
 
