@@ -27,3 +27,13 @@ More generally, follow your Hybrid Framework's documentation for integrating Thi
 Once you have successfully linked to the framework you need to [start the service](https://github.com/dequelabs/Worldspace-for-iOS/blob/master/AttestiOSApp/AppDelegate.swift). It is this service that you can utilize to fetch Accessibility results.
 
 With the service started you should be able to fetch results the same way you did from our demo application. See Getting Started.
+
+## Avoid Running in Production
+
+Running HTTP Services in production may not be ideal for some applications. Avoiding having the service run in production is trivial:
+
+```
+#if DEBUG
+    Attest.startHTTPServer(AppDelegate.HTTP_PORT_NUMBER)
+#endif
+```
