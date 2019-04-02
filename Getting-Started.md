@@ -1,5 +1,5 @@
 ### Dependencies
-* Xcode 9.0+
+* Xcode 9.0 - 10.1
 * A [free](https://accessibility.deque.com/ios-accessibility-testing-free-trial) or [enterprise](http://agora.dequecloud.com/artifactory/webapp/#/login) API Key
 * Firewall that does not block agora.dequecloud.com
 * Clone the [Deque University for iOS](https://github.com/dequelabs/Deque-University-for-iOS) Demo Application
